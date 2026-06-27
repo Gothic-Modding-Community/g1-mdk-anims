@@ -52,4 +52,5 @@ Model ("ROPEWAY_OW")
 				*eventSFX		(960	"ROPEWAY_End"		)
 			}
 	}
+}
 
