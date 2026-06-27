@@ -14,14 +14,14 @@ Model ("Golem")
 //	Fist-RUN
 			ani			("s_FistRun"					1	"s_FistRun"		0.0	0.0	MI	"golem_walkambient01_KP01.asc"	F	0	89 FPS:12.5)
 			{
-				*eventPFX	(20		"Firegolem_Fire"	"BIP01 L UpperArm"	ATTACH	)
-				*eventPFX	(30		"Firegolem_Fire"	"BIP01 L UpperArm"	ATTACH	)
-				*eventPFX	(35		"Firegolem_Fire"	"BIP01 L Foot"		ATTACH	)
-				*eventPFX	(40		"Firegolem_Fire"	"BIP01 Head"		ATTACH	)
-				*eventPFX	(50		"Firegolem_Fire"	"BIP01 L ForeArm"	ATTACH	)
-				*eventPFX	(55		"Firegolem_Fire"	"BIP01 R Foot"		ATTACH	)
-				*eventPFX	(60		"Firegolem_Fire"	"BIP01"				ATTACH	)
-				*eventPFX	(70		"Firegolem_Fire"	"BIP01 R ForeArm"	ATTACH	)
+				*eventPFX	(20		0	"Firegolem_Fire"	"BIP01 L UpperArm"	ATTACH	)
+				*eventPFX	(30		0	"Firegolem_Fire"	"BIP01 L UpperArm"	ATTACH	)
+				*eventPFX	(35		0	"Firegolem_Fire"	"BIP01 L Foot"		ATTACH	)
+				*eventPFX	(40		0	"Firegolem_Fire"	"BIP01 Head"		ATTACH	)
+				*eventPFX	(50		0	"Firegolem_Fire"	"BIP01 L ForeArm"	ATTACH	)
+				*eventPFX	(55		0	"Firegolem_Fire"	"BIP01 R Foot"		ATTACH	)
+				*eventPFX	(60		0	"Firegolem_Fire"	"BIP01"				ATTACH	)
+				*eventPFX	(70		0	"Firegolem_Fire"	"BIP01 R ForeArm"	ATTACH	)
 			}
 
 			ani			("s_FistRunL"					1	"s_FistRunL"	0.0	0.0	M.	"Golem_Run_M01.asc"				F	12	31)
@@ -30,14 +30,14 @@ Model ("Golem")
 				*eventPFX	(12	1	"GolemDust"	"BIP01 L Foot"	ATTACH	)
 				*eventCamTremor (12 1000	700	  2  8 )
 				
-				*eventPFX	(15		"Firegolem_Fire"	"BIP01 Head"	ATTACH	)
+				*eventPFX	(15		0	"Firegolem_Fire"	"BIP01 Head"	ATTACH	)
 				
 				*eventSFX	(22	"GOL_StepBoom"	)
 				*eventPFX	(22	2	"GolemDust"	"BIP01 R Foot"	ATTACH	)
 				*eventCamTremor (22 1000	700	  2  5 )
 				
-				*eventPFX	(25		"Firegolem_Fire"	"BIP01 L UpperArm"	ATTACH	)
-				*eventPFX	(27		"Firegolem_Fire"	"BIP01 R UpperArm"	ATTACH	)
+				*eventPFX	(25		0	"Firegolem_Fire"	"BIP01 L UpperArm"	ATTACH	)
+				*eventPFX	(27		0	"Firegolem_Fire"	"BIP01 R UpperArm"	ATTACH	)
 			}
 
 			ani			("t_FistJumpB"					1	"s_FistRun"		0.1	0.1	M.	"Gol_JumpB_M01.asc"			F	3	27)
@@ -122,15 +122,15 @@ Model ("Golem")
 
 				*eventSFX	(1	"GOL_Falldown"	EMPTY_SLOT	)
 				
-				*eventPFX	(20		"Firegolem_Fire"	"BIP01 Head"	ATTACH	)
+				*eventPFX	(20		0	"Firegolem_Fire"	"BIP01 Head"	ATTACH	)
 				
-				*eventPFX	(17		"GolemDust"	"BIP01 R HAND")
+				*eventPFX	(17		0	"GolemDust"	"BIP01 R HAND")
 
-				*eventPFX	(45		"GolemDust"	"BIP01 SPINE1")
+				*eventPFX	(45		0	"GolemDust"	"BIP01 SPINE1")
 
-				*eventPFX	(58		"GolemDust"	"BIP01 SPINE")
+				*eventPFX	(58		0	"GolemDust"	"BIP01 SPINE")
 				
-				*eventPFX	(65		 "Firegolem_Deadsmoke"	"BIP01"	)
+				*eventPFX	(65		0	"Firegolem_Deadsmoke"	"BIP01"	)
 			}
 			ani			("s_DeadB"					1	"s_DeadB"		0.0 0.0 M.	"Gol_Dead2_M02.asc"		F	75	75)
 

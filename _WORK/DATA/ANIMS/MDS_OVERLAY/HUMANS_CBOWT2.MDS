@@ -45,7 +45,7 @@ Model ("HuS")
 
 
 // Shoot + Reload
-			aniBlend	("t_CBowAim_2_CBowShoot"		"s_CbowShoot")
+			aniBlend	("t_CBowAim_2_CBowShoot"		"s_CbowShoot" 0.0 0.0)
 			ani			("s_CBowShoot"				1	"s_CBowShoot"	0.0 0.0 M.	"Hum_CBowAimT2.asc"		F	6	6)
 			{			
 				*eventMMStartAni	(6	"S_SHOOT"	"ZS_RIGHTHAND")

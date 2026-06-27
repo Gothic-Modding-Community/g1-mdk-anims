@@ -19,14 +19,14 @@ Model ("Golem")
 //	RUN
 			ani			("s_Run"					1	"s_Run"		0.0	0.0	MI	"golem_walkambient01_KP01.asc"	F	0	89 FPS:12.5)
 			{				
-				*eventPFX	(20		"Icegolem_Glittere"	"BIP01 L UpperArm"	ATTACH	)
-				*eventPFX	(30		"Icegolem_Glitter"	"BIP01 L UpperArm"	ATTACH	)
-				*eventPFX	(35		"Icegolem_Glitter"	"BIP01 L Foot"		ATTACH	)
-				*eventPFX	(40		"Icegolem_Glitter"	"BIP01 Head"		ATTACH	)
-				*eventPFX	(50		"Icegolem_Glitter"	"BIP01 L ForeArm"	ATTACH	)
-				*eventPFX	(55		"Icegolem_Glitter"	"BIP01 R Foot"		ATTACH	)
-				*eventPFX	(60		"Icegolem_Glitter"	"BIP01"				ATTACH	)
-				*eventPFX	(70		"Icegolem_Glitter"	"BIP01 R ForeArm"	ATTACH	)
+				*eventPFX	(20		0	"Icegolem_Glitter"	"BIP01 L UpperArm"	ATTACH	)
+				*eventPFX	(30		0	"Icegolem_Glitter"	"BIP01 L UpperArm"	ATTACH	)
+				*eventPFX	(35		0	"Icegolem_Glitter"	"BIP01 L Foot"		ATTACH	)
+				*eventPFX	(40		0	"Icegolem_Glitter"	"BIP01 Head"		ATTACH	)
+				*eventPFX	(50		0	"Icegolem_Glitter"	"BIP01 L ForeArm"	ATTACH	)
+				*eventPFX	(55		0	"Icegolem_Glitter"	"BIP01 R Foot"		ATTACH	)
+				*eventPFX	(60		0	"Icegolem_Glitter"	"BIP01"				ATTACH	)
+				*eventPFX	(70		0	"Icegolem_Glitter"	"BIP01 R ForeArm"	ATTACH	)
 			}
 			ani			("t_Run_2_RunL"				1	"s_RunL"	0.0	0.0	M.	"Golem_Run_M01.asc"				F	1	11)
 			ani			("s_RunL"					1	"s_RunL"	0.0	0.0	M.	"Golem_Run_M01.asc"				F	12	31)
@@ -37,8 +37,8 @@ Model ("Golem")
 				*eventSFX	(22	"GOL_StepBoom"	)
 				*eventPFX	(22	2	"GolemDust"	"BIP01 R Foot"	ATTACH	)
 				
-				*eventPFX	(25		"Icegolem_Glitter"	"BIP01 L UpperArm"	ATTACH	)
-				*eventPFX	(27		"Icegolem_Glitter"	"BIP01 R UpperArm"	ATTACH	)
+				*eventPFX	(25		0	"Icegolem_Glitter"	"BIP01 L UpperArm"	ATTACH	)
+				*eventPFX	(27		0	"Icegolem_Glitter"	"BIP01 R UpperArm"	ATTACH	)
 			}
 
 			ani			("t_RunL_2_Run"				1	"s_Run"		0.0	0.0	M.	"Golem_Run_M01.asc"			F	32	38)
@@ -123,7 +123,7 @@ Model ("Golem")
 			aniAlias	("s_MagRunL"				1	"s_MagRunL"			0.0	0.0	M.	"s_RunL"				F)
                                                                         	
 			aniAlias	("t_MagRunL_2_MagRun"		1	"s_MagRun"			0.0	0.0	M.	"t_RunL_2_Run"			F)
-			aniBlend	("t_MagRunR_2_MagRun"				"s_MagRun") 	
+			aniBlend	("t_MagRunR_2_MagRun"				"s_MagRun" 0.0 0.0) 	
                                                                         	
 			aniAlias	("t_MagJumpB"				1	"s_MagRun"			0.1	0.1	M.	"t_JumpB"				F)
                                                                         	
@@ -134,7 +134,7 @@ Model ("Golem")
 			aniAlias	("s_MagWalkL"				1	"s_MagWalkL"		0.0	0.0	M.	"s_WalkL"				F)
                                                                         	
 			aniAlias	("t_MagWalkL_2_MagWalk"		1	"s_MagWalk"			0.0	0.0	M.	"t_WalkL_2_Walk"		F)
-			aniBlend	("t_MagWalkR_2_MagWalk"			"s_MagWalk")    	
+			aniBlend	("t_MagWalkR_2_MagWalk"			"s_MagWalk" 0.0 0.0)    	
                                                                         	
 //	Mag-Walk Backwards Movement                                         	
 			aniBlend	("t_MagWalk_2_MagWalkBL"		"s_MagWalkBL"		0.1	0.1)
@@ -187,7 +187,7 @@ Model ("Golem")
 
 				*eventPFX	(58	8	"GolemDust"	"BIP01 SPINE")
 				
-				*eventPFX	(65		 "Icegolem_Deadsmoke"	"BIP01"	)
+				*eventPFX	(65		0	"Icegolem_Deadsmoke"	"BIP01"	)
 
 			}
 			ani			("s_DeadB"					1	"s_DeadB"		0.0 0.0 M.	"Gol_Dead2_M02.asc"		F	75	75)

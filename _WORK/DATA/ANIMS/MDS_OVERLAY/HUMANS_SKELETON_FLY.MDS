@@ -52,7 +52,7 @@ Model ("HuS")
 // ---------------------------------------------------------------------------------------------------------------
 //	Run-Mode
 			aniAlias	("s_Run"				1	"s_Run"			0.1	0.1	MI	"s_FistRun"			F)
-			aniBlend	("t_Run_2_RunL"			1	"s_RunL"		0.2	0.2)
+			aniBlend	("t_Run_2_RunL"			"s_RunL"		0.2	0.2)
 			aniAlias	("s_RunL"				1	"s_RunL"		0.0	0.0	M.	"s_FistRunL"		F)
 
 			aniBlend	("t_RunL_2_Run"				"s_Run"			0.2	0.2)
@@ -93,7 +93,7 @@ Model ("HuS")
 //	FISTRUN-Mode
 			ani			("s_FistRun"			1	"s_FistRun"		0.0	0.2	MI	"Ske_Fly_A02.asc"			F	30	59)
 
-			aniBlend	("t_FistRun_2_FistRunL"	1	"s_FistRunL"	0.2	0.2)
+			aniBlend	("t_FistRun_2_FistRunL"		"s_FistRunL"	0.2	0.2)
 			ani			("s_FistRunL"			1	"s_FistRunL"	0.1	0.0	M.	"Ske_Fly_A02.asc"			F	0	24)
 			
 			aniBlend	("t_FistRunL_2_FistRun"		"s_FistRun"		0.2	0.2)
@@ -105,7 +105,7 @@ Model ("HuS")
 // ---------------------------------------------------------------------------------------------------------------
 //	MagRun-Mode
 			aniAlias	("s_MagRun"					1	"s_MagRun"			0.1	0.1	MI	"s_FistRun"			F)
-			aniBlend	("t_MagRun_2_MagRunL"		1	"s_MagRunL"			0.2	0.2)
+			aniBlend	("t_MagRun_2_MagRunL"			"s_MagRunL"			0.2	0.2)
 			aniAlias	("s_MagRunL"				1	"s_MagRunL"			0.0	0.0	M.	"s_FistRunL"		F)
 
 			aniBlend	("t_MagRunL_2_MagRun"			"s_MagRun"			0.2	0.2)

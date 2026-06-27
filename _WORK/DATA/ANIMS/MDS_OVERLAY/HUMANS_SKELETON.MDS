@@ -105,4 +105,4 @@ Model ("HuS")
 	// Spawn
 			ani			("t_Spawn"				1	""				0.1	0.2	M.	"Ske_Spawn_A02.asc"			F	51	99)
 	}
-
+}

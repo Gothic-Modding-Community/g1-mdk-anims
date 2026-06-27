@@ -53,7 +53,7 @@ Model ("HuS")
 			ani			("c_bow_9"					4	""				0.0	0.0	..	"Hum_BowAutoAimT2.asc"	F	8	8)
 			aniComb		("s_BowAim"					1	"s_BowAim"		0.0	0.0	M.	"c_bow_"	9)
 // Shoot + Reload
-			aniBlend	("t_BowAim_2_BowShoot"			"s_BowShoot")
+			aniBlend	("t_BowAim_2_BowShoot"			"s_BowShoot" 0.0 0.0)
 			ani			("s_BowShoot"				1	"s_BowShoot"	0.0 0.0 M.	"Hum_BowAimT2.asc"		F	12	12)
 			{
 				*eventSFX		(12	"BowShoot")

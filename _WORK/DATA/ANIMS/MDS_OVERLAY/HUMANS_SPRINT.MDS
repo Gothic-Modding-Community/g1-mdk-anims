@@ -19,9 +19,9 @@ Model ("HuS")
 			ani			("s_RunL"				1	"s_RunL"		0.0	0.1	M.	"Hum_Sprint_M01.asc"		F	6	18)
 			{
 				*eventSFXGrnd	(9	"Run")
-				*eventPFX	(10	 "MFX_SPEED_FOOTSTEPS"	"Bip01 L Foot"	ATTACH	)
+				*eventPFX	(10	0	"MFX_SPEED_FOOTSTEPS"	"Bip01 L Foot"	ATTACH	)
 				*eventSFXGrnd	(15	"Run")
-				*eventPFX	(16	 "MFX_SPEED_FOOTSTEPS"	"Bip01 R Foot"	ATTACH	)
+				*eventPFX	(16	0	"MFX_SPEED_FOOTSTEPS"	"Bip01 R Foot"	ATTACH	)
 			}
 
 			ani			("t_RunL_2_Run"			1	"s_Run"			0.0	0.0	M.	"Hum_Sprint_M01.asc"		F	19	26)
