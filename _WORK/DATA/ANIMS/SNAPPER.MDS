@@ -260,9 +260,9 @@ Model ("Snapper")
 		ani			("t_FallDn_2_Dive"			1	"s_Dive"		0.5	0.0	MF	"Snapper_FallDive_KW01.asc"	F	1	31	FPS:15)
 
 		ani			("s_Dive"					1	"s_Dive"		0.1	0.1	MF	"Sna_Dive_Jue01.asc"		F	8	8)
-		aniBlend	("t_Dive_2_DiveF"				"s_DiveF")
+		aniBlend	("t_Dive_2_DiveF"				"s_DiveF"	0.0 0.0)
 		ani			("s_DiveF"					1	"s_DiveF"		0.1	0.1	MF	"Sna_Dive_Jue01.asc"		F	8	29)
-		aniBlend	("t_DiveF_2_Dive"				"s_Dive")
+		aniBlend	("t_DiveF_2_Dive"				"s_Dive"	0.0 0.0)
 
 		ani			("t_DiveF_2_Swim"			1	"s_Swim"		0.0	0.0	MF	"Sna_Dive_Jue01.asc"		F	31	39)
 
@@ -410,4 +410,4 @@ Model ("Snapper")
 
 
 	}
-				*eventSFX	(1	"SHA_Die"	EMPTY_SLOT	)
+}

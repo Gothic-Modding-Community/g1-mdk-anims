@@ -576,4 +576,5 @@ Model ("Gobbo")
 			aniAlias	("t_Victim_Sle_2_Stand"		1	""						0.0	0.2	M.	"t_Stand_2_Sleep"	R)
 
 	}
+}
 

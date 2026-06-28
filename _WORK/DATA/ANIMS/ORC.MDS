@@ -135,7 +135,7 @@ Model ("Orc")
 			ani			("t_WalkStrafeR"		1	"s_Walk"		0.2	0.2	M.	"Orc_WalkStrafeL_R_A01.asc"	F	15	30	)
 			{
 				*eventSFX	(16	"ORC_AMBIENT_SHORT"	EMPTY_SLOT	)
-				*eventSFXGrnd	(25	"Turn)
+				*eventSFXGrnd	(25	"Turn")
 				*eventSFXGrnd	(29	"Turn")
 			}
 
@@ -192,7 +192,7 @@ Model ("Orc")
  			ani		("s_JumpUpLow"              1   "t_JumpUpLow_2_Stand"	0.0 0.0 MF	"Orc_JumpUpLow_jue02.asc" F   10	14)
             ani     ("t_JumpUpLow_2_Stand"  	1   ""						0.0 0.1 MF	"Orc_JumpUpLow_jue02.asc" F   14	29	)
 			{
-				*eventPFX		(17 "ZMODELLANDDUST" "BIP01 L Foot")
+				*eventPFX		(17 0 "ZMODELLANDDUST" "BIP01 L Foot")
 				*eventSFXGrnd	(17	"Run")
 				*eventSFXGrnd	(23	"Run")
 			}
@@ -208,8 +208,8 @@ Model ("Orc")
 			ani     ("s_JumpUpMid"              1   "t_JumpUpMid_2_Stand"	0.0 0.0 MF	"Orc_JumpUpMid_jue02.asc" 		F   10	12)
             ani     ("t_JumpUpMid_2_Stand"  	1   ""						0.0 0.1 MF	"Orc_JumpUpMid_jue02.asc" 		F   12	35	)
 			{
-				*eventPFX		(12 "ZMODELLANDDUST" "BIP01 L Hand")
-				*eventPFX		(12 "ZMODELLANDDUST" "BIP01 R Hand")
+				*eventPFX		(12 0 "ZMODELLANDDUST" "BIP01 L Hand")
+				*eventPFX		(12 0 "ZMODELLANDDUST" "BIP01 R Hand")
 
 				*eventSFXGrnd	(25	"Run")
 				*eventSFXGrnd	(28	"Run")
@@ -1041,7 +1041,7 @@ Model ("Orc")
 
 
 // Shoot + Reload
-			aniBlend	("t_CBowAim_2_CBowShoot"		"s_CbowShoot")
+			aniBlend	("t_CBowAim_2_CBowShoot"		"s_CbowShoot"		0.0 0.0)
 			ani			("s_CBowShoot"				1	"s_CBowShoot"	0.0 0.0 M.	"Orc_CBow_jue02.asc"		F	53	53)
 			{
 				*eventMMStartAni	(53	"S_SHOOT"	"ZS_RIGHTHAND")
@@ -1483,8 +1483,8 @@ Model ("Orc")
 			aniAlias	("t_Ladder_S0_2_Stand"		1	""				0.0	0.0	MF	"t_Ladder_Stand_2_S0"		R)
 			ani			("t_Ladder_S0_2_S1"			1	"s_Ladder_S1"	0.0	0.0	MF	"Orc_Ladder_Y+10_jue02.asc"	F	15	45)
 			{
-				*eventSFX	(16	"Ladder_Step"	EMTPY_SLOT	)
-				*eventSFX	(31	"Ladder_Step"	EMTPY_SLOT	)
+				*eventSFX	(16	"Ladder_Step"	EMPTY_SLOT	)
+				*eventSFX	(31	"Ladder_Step"	EMPTY_SLOT	)
 			}
 			// 2m Leiter
 			aniAlias	("s_Ladder_S1"				1	"s_Ladder_S1"	0.0	0.0	MF	"s_Ladder_S0"				F)
@@ -1495,8 +1495,8 @@ Model ("Orc")
 			}
 			ani			("t_Ladder_Stand_2_S1"		1	"s_Ladder_S1"	0.2	0.0	MF	"Orc_Ladder_Y+10_jue02.asc"	F	67	95)
 			{
-				*eventSFX	(85	"Ladder_Step"	EMTPY_SLOT	)
-				*eventSFX	(90	"Ladder_Step"	EMTPY_SLOT	)
+				*eventSFX	(85	"Ladder_Step"	EMPTY_SLOT	)
+				*eventSFX	(90	"Ladder_Step"	EMPTY_SLOT	)
 			}
 			aniAlias	("t_Ladder_S1_2_S0"			1	"s_Ladder_S0"	0.0	0.0	MF	"t_Ladder_S0_2_S1"			R)
 			aniAlias	("t_Ladder_S1_2_S2"			1	"s_Ladder_S2"	0.0	0.0	MF	"t_Ladder_S0_2_S1"			F)

@@ -115,11 +115,11 @@ Model ("Lurker")
 ///////////////////
 
 // Movement-Modes
-			aniBlend	("t_FistRun_2_FistWalk"				"s_FistWalk")
-			aniBlend	("t_FistWalk_2_FistRun"				"s_FistRun")
+			aniBlend	("t_FistRun_2_FistWalk"				"s_FistWalk"		0.0 0.0)
+			aniBlend	("t_FistWalk_2_FistRun"				"s_FistRun"		0.0 0.0)
 
-			aniBlend	("t_FistRunL_2_FistWalkL"			"s_FistWalkL")
-			aniBlend	("t_FistWalkL_2_FistRunL"			"s_FistRunL")
+			aniBlend	("t_FistRunL_2_FistWalkL"			"s_FistWalkL"		0.0 0.0)
+			aniBlend	("t_FistWalkL_2_FistRunL"			"s_FistRunL"		0.0 0.0)
 			
 //	aus dem Rennen direkt Springen
 			ani			("t_FistRunL_2_Jump"			1	"s_Jump"		0.3	0.0	MF	"Lur_Jump_M01.asc"			F	6	16)
@@ -193,7 +193,7 @@ Model ("Lurker")
 			aniAlias	("s_FallB"						1	"s_FallB"		0.2 0.0 MF	"s_Fall"					F)
 			aniAlias	("t_FallB_2_FallenB"			1	"s_FallenB"		0.0 0.0 M.	"t_Fall_2_Fallen"			F)
 			aniAlias	("s_FallenB"					1	"s_FallenB"		0.0 0.0 M.	"s_Fallen"					F)
-			aniAlias	("t_FallenB_2_Stand"			1	""				0.0 0.2 M.	"t_Fallen_2_Stand"			F
+			aniAlias	("t_FallenB_2_Stand"			1	""				0.0 0.2 M.	"t_Fallen_2_Stand"			F)
 
 //			ani			("s_Slide"						1	"s_Slide"		0.1	0.5	M.	"Lur_Fallen_M01.asc"		F	3	3)
 //			ani			("s_SlideB"						1	"s_SlideB"		0.1	0.5	M.	"Lur_FallenB_M01.asc"		F	3	3)
@@ -333,7 +333,7 @@ Model ("Lurker")
 			ani			("t_FistAtWater"		1	""					0.1 0.2 M.	"Lur_SwimAt_M01.asc"		F	40	55)
 			{
 				*eventTag	(0	"DEF_OPT_FRAME"		"17")
-				*eventTag	("DEF_HIT_LIMB"		"BIP01 L PONYTAIL1")
+				*eventTag	(0	"DEF_HIT_LIMB"		"BIP01 L PONYTAIL1")
 			}
 
 	// während des Laufens zuschlagen
@@ -413,4 +413,4 @@ Model ("Lurker")
 			aniAlias	("t_Victim_Sle_2_Stand"		1	""						0.0	0.2	M.	"t_Stand_2_Sleep"	R)
 
 	}
-
+}

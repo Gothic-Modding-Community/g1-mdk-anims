@@ -116,7 +116,7 @@ Model ("Harpie")
 //	FALLDN
 	// ---------------------------------------------------------------------------------------------------------------------------------
 	// Freier Fall
-			aniAlias	("s_FallDn"						1	"s_FallDn"		0.0	0.0	MF	"s_FistRun")
+			aniAlias	("s_FallDn"						1	"s_FallDn"		0.0	0.0	MF	"s_FistRun"			F)
 		// -----------------------------------------------------------------------------------------------------------------------------
 		// Landung auf den Beinen ohne Schaden
 			aniAlias	("t_FallDn_2_Stand"				1	""				0.1	0.1	M.	"s_FistRun"				F)
@@ -253,5 +253,5 @@ Model ("Harpie")
 
 		
 // kein Sleep Victim
-
-
+	}
+}

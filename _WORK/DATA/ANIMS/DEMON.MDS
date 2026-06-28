@@ -108,7 +108,7 @@ Model ("Demon")
 //	FALLDN
 	// ---------------------------------------------------------------------------------------------------------------------------------
 	// Freier Fall
-			aniAlias	("s_FallDn"						1	"s_FallDn"		0.0	0.0	MF	"s_FistRun")
+			aniAlias	("s_FallDn"						1	"s_FallDn"		0.0	0.0	MF	"s_FistRun"				F)
 		// -----------------------------------------------------------------------------------------------------------------------------
 		// Landung auf den Beinen ohne Schaden
 			aniAlias	("t_FallDn_2_Stand"				1	""				0.2	0.1	M.	"t_FistRun_2_FistRunL"	R)
@@ -144,7 +144,7 @@ Model ("Demon")
        			*eventSFX	( 2     "DEM_WINGFLAP"           )
 				*eventSFX   ( 1     "DEM_DIE"			EMPTY_SLOT     )
        			*eventSFX	(12	"M_FALL_HUGE"	EMPTY_SLOT	)
-       			*eventPFX	( 33	"BFX_DEMON_DEAD"	"BIP01"   ATTACH	)
+       			*eventPFX	( 33	0	"BFX_DEMON_DEAD"	"BIP01"   ATTACH	)
 			}
 			ani			("s_Dead"						1	"s_Dead"		0.0	0.0	M.	"Dem_Dead_M01.asc"		F	35	35)
 
@@ -156,7 +156,7 @@ Model ("Demon")
 				*eventSFX	(14	"M_FALL_HUGE"	EMPTY_SLOT	)
 				*eventSFX	(25	"DEM_DIE"	EMPTY_SLOT	)
        			*eventSFX	(43	"M_FALL_SMALL"	EMPTY_SLOT	)
-       			*eventPFX	(72	 1	"BFX_DEMON_DEAD"	"BIP01"	"ATTACH"	)
+       			*eventPFX	(72	 1	"BFX_DEMON_DEAD"	"BIP01"	ATTACH	)
 			}
 			ani			("s_DeadB"						1	"s_DeadB"		0.0	0.0	M.	"Dem_Dead_A10.asc"		F	75	75)
 			
@@ -223,7 +223,7 @@ Model ("Demon")
 			ani			("t_Warn"				1	""				0.1	0.1	M.	"Dem_Warn_M01.asc"			F	1	39)
 			{
 				*eventSFX	( 10	"DEM_WARN"      	EMPTY_SLOT     )
-				*eventPFX	( 12 	"DEMON_FLAMETHROWER"	"BIP01 HEAD"	ATTACH	)
+				*eventPFX	( 12 	0	"DEMON_FLAMETHROWER"	"BIP01 HEAD"	ATTACH	)
 				*eventSFX   ( 4     "DEM_WINGFLAP"           )
        			*eventSFX   ( 23    "DEM_WINGFLAP"           )
        			//*eventPFXStop	(30	 1	)
@@ -239,7 +239,7 @@ Model ("Demon")
 
 			ani			("t_spawn"				1	"s_fistrun"		0.0	0.1	M.	"Dem_Spawn_A01.asc"			F	1	49)
 			{
-					*eventPFX		(1		"SPAWN_DEMON"		"BIP01"		ATTACH		)
+					*eventPFX		(1		0		"SPAWN_DEMON"		"BIP01"		ATTACH		)
 			}
 
 
@@ -259,4 +259,5 @@ Model ("Demon")
 		
 // kein Sleep Victim
 
+	}
 };

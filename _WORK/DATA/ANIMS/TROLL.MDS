@@ -31,22 +31,22 @@ Model ("Troll")
 			{
 				*eventSFX	(25	"TRO_AMBIENT"	EMPTY_SLOT	)
 			}
-			aniBlend	("t_FistRun_2_FistRunL"			"s_FistRunL")
+			aniBlend	("t_FistRun_2_FistRunL"			"s_FistRunL"	0.0	0.0)
 //	Fist-Run-Loop
 			ani			("s_FistRunL"				1	"s_FistRunL"	0.0	0.0	M.	"Tro_RunLoop_M01.asc"	F	0	24)
 			{
 				*eventSFX	(14	"TRO_STEPBOOM"		EMPTY_SLOT	)
-				*eventPFX	(14	"GolemDust"	"BIP01 R Foot"	ATTACH	)
+				*eventPFX	(14	0	"GolemDust"	"BIP01 R Foot"	ATTACH	)
 				*eventCamTremor (14 1000	700	  2  5 )
 				
-				*eventPFX	(17	"GolemDust"	"BIP01 L Foot"	ATTACH	)
+				*eventPFX	(17	0	"GolemDust"	"BIP01 L Foot"	ATTACH	)
 				*eventSFX	(17	"TRO_STEPBOOM"		EMPTY_SLOT	)
 				
 				
 			}
 
-			aniBlend	("t_FistRunL_2_FistRun"			"s_FistRun")
-			aniBlend	("t_FistRunR_2_FistRun"			"s_FistRun")
+			aniBlend	("t_FistRunL_2_FistRun"			"s_FistRun"	0.0	0.0)
+			aniBlend	("t_FistRunR_2_FistRun"			"s_FistRun"	0.0	0.0)
 //	Fist-Run Backwards Movement
 			aniAlias	("t_FistJumpB"				1	"s_FistRun"		0.0	0.0	M.	"s_FistRunL"			R)
 
@@ -58,9 +58,9 @@ Model ("Troll")
 			ani			("s_FistWalkL"				1	"s_FistWalkL"	0.0	0.1	M.	"Tro_WalkLoop_M01.asc"	F	13	62)
 			{
 				*eventSFX	(20	"TRO_STEPLIGHT"			EMPTY_SLOT	)
-				*eventPFX	(20	"GolemDust"	"BIP01 R Foot"	ATTACH	)
+				*eventPFX	(20	0	"GolemDust"	"BIP01 R Foot"	ATTACH	)
 				*eventSFX	(44	"TRO_STEPLIGHT"			EMPTY_SLOT	)
-				*eventPFX	(44	"GolemDust"	"BIP01 L Foot"	ATTACH	)
+				*eventPFX	(44	0	"GolemDust"	"BIP01 L Foot"	ATTACH	)
 			}
 
 			ani			("t_FistWalkL_2_FistWalk"	1	"s_FistWalk"	0.0	0.0	M.	"Tro_WalkLoop_M01.asc"		F	63	74)
@@ -319,3 +319,4 @@ Model ("Troll")
 
 	}
 //	FIST FIGHTING
+}

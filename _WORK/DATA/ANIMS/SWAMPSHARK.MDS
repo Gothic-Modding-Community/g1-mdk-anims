@@ -41,7 +41,7 @@ Model ("Swampshark")
 //	Fist-Walk
 			ani			("s_FistWalk"					1	"s_FistWalk"	0.0	0.0	M.	"Swa_Walk_Ambient_Jue01.asc"	F	0	-1	FPS:5)
 
-			aniBlend	("t_FistWalk_2_FistWalkL"			"s_FistWalkL")
+			aniBlend	("t_FistWalk_2_FistWalkL"			"s_FistWalkL"	0.0 0.0)
 			ani			("s_FistWalkL"					1	"s_FistWalkL"	0.0	0.0	M.	"Swa_Walk_V01.asc"			F	11	79)
 			{
 				*eventSFX	(12	"SWA_SLIDE"	EMPTY_SLOT	)
@@ -49,13 +49,13 @@ Model ("Swampshark")
 				*eventSFX	(50	"SWA_SLIDE"	EMPTY_SLOT	)
 			}
 
-			aniBlend	("t_FistWalkL_2_FistWalk"				"s_FistWalk")
-			aniBlend	("t_FistWalkR_2_FistWalk"				"s_FistWalk")
+			aniBlend	("t_FistWalkL_2_FistWalk"				"s_FistWalk"	0.0 0.0)
+			aniBlend	("t_FistWalkR_2_FistWalk"				"s_FistWalk"	0.0 0.0)
 //	Fist-Walk Backwards Movement
-			aniBlend	("t_FistWalk_2_FistWalkBL"			"s_FistWalkBL)
+			aniBlend	("t_FistWalk_2_FistWalkBL"			"s_FistWalkBL"	0.0 0.0)
 			aniAlias	("s_FistWalkBL"					1	"s_FistWalkBL"	0.0	0.0	M.	"s_FistWalkL"				R)
-			aniBlend	("t_FistWalkBL_2_FistWalk"			"s_FistWalk")
-			aniBlend	("t_FistWalkBR_2_FistWalk"			"s_FistWalk")			
+			aniBlend	("t_FistWalkBL_2_FistWalk"			"s_FistWalk"	0.0 0.0)
+			aniBlend	("t_FistWalkBR_2_FistWalk"			"s_FistWalk"	0.0 0.0)			
 
 /////////////////////
 //	FIST TURNING
@@ -245,5 +245,6 @@ Model ("Swampshark")
 
 // kein Sleep Victim
 
+		aniAlias	("t_WalkWL_2_RunL"		1	""				0.0	0.1	M.	"s_FistWalkL"			F)
 	}
-			aniAlias	("t_WalkWL_2_RunL"		1	""				0.0	0.1	M.	"s_FistWalkL"			F)
+}

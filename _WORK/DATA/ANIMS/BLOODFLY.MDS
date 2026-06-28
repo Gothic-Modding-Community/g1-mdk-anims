@@ -42,7 +42,7 @@ Model ("Bloodfly")
 				*eventSFX       (31     "BLO_WINGS"      	EMPTY_SLOT	    			)
 			}
 			
-			aniBlend	("t_FistRunR_2_FistRun"				"s_FistRun")
+			aniBlend	("t_FistRunR_2_FistRun"				"s_FistRun" 0.0 0.0)
 
 			aniAlias	("t_FistJumpB"					1	"s_FistRun"		0.1	0.1	M.	"s_FistRunL"				R)
 
@@ -210,9 +210,9 @@ Model ("Bloodfly")
 			ani			("t_Stand_2_Freeze_Victim"	1	"s_Freeze_Victim"		0.0	0.0	M.	"Blo_Walk_M01.asc"	F	11	13)
 			ani			("s_Freeze_Victim"			1	"s_Freeze_Victim"		0.0	0.0	M.	"Blo_Walk_M01.asc"	F	14	14)
 
-		
+			
 // kein Sleep Victim
 
-
+	}
 }
 

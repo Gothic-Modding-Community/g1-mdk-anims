@@ -350,7 +350,7 @@ Model ("Waran")
 			}
 			ani			("t_Eat_2_Stand"		1	""				0.0	0.0	M.	"waran_Eat_KM01.asc"		F	67	89)
 
-			ani			("t_Stand_2_Sleep"		1	"s_Sleep"		0.0	0.0	M.	"waran_Sleep_A01.asc"		F	1	19
+			ani			("t_Stand_2_Sleep"		1	"s_Sleep"		0.0	0.0	M.	"waran_Sleep_A01.asc"		F	1	19)
 			ani			("s_Sleep"				1	"s_Sleep"		0.0	0.0	M.	"waran_Sleep_A01.asc"		F	20	40)
 			ani			("t_Sleep_2_Stand"		1	""				0.0	0.0	M.	"waran_Sleep_A01.asc"		F	41	59)
 
@@ -395,3 +395,4 @@ Model ("Waran")
 
 	}
 
+}

@@ -150,11 +150,11 @@ Model ("Crawler")
 /////////////////////
 
 // Movement-Modes
-			aniBlend	("t_FistRun_2_FistWalk"			"s_FistWalk")
-			aniBlend	("t_FistWalk_2_FistRun"			"s_FistRun")
+			aniBlend	("t_FistRun_2_FistWalk"			"s_FistWalk"		0.0	0.0)
+			aniBlend	("t_FistWalk_2_FistRun"			"s_FistRun"		0.0	0.0)
 			
-			aniBlend	("t_FistRunL_2_FistWalkL"		"s_FistWalkL")
-			aniBlend	("t_FistWalkL_2_FistRunL"		"s_FistRunL")
+			aniBlend	("t_FistRunL_2_FistWalkL"		"s_FistWalkL"		0.0	0.0)
+			aniBlend	("t_FistWalkL_2_FistRunL"		"s_FistRunL"		0.0	0.0)
 
 // Swim / WaterWalk
 			aniAlias	("t_WalkWL_2_RunL"			1	""				0.1	0.1	M.	"s_FistWalkL"				F)
@@ -367,4 +367,5 @@ Model ("Crawler")
 // kein Sleep Victim
 
 	}
+}
 

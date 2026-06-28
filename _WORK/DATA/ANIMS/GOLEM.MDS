@@ -37,7 +37,7 @@ Model ("Golem")
 				*eventCamTremor (22 1000	500	  2  5 )
 			}
 			ani			("t_FistRunL_2_FistRun"			1	"s_FistRun"		0.0	0.0	M.	"Golem_Run_M01.asc"			F	32	38)
-			aniBlend	("t_FistRunR_2_FistRun"				"s_FistRun")
+			aniBlend	("t_FistRunR_2_FistRun"				"s_FistRun"		0.0	0.0)
 
 			ani			("t_FistJumpB"					1	"s_FistRun"		0.1	0.1	M.	"Gol_JumpB_M01.asc"			F	3	27)
 			{
@@ -76,7 +76,7 @@ Model ("Golem")
 				*eventPFX	(42	2	"GolemDust"	"Bip01 L Foot"	ATTACH	)
 			}
 			ani			("t_FistWalkL_2_FistWalk"		1	"s_FistWalk"		0.0	0.0	M.	"golem_walk_03d.asc"		F	50	64)
-			aniBlend	("t_FistWalkR_2_FistWalk"				"s_FistWalk")
+			aniBlend	("t_FistWalkR_2_FistWalk"				"s_FistWalk"		0.0	0.0)
 
 //	Fist-Walk Backwards Movement
 			aniBlend	("t_FistWalk_2_FistWalkBL"			"s_FistWalkBL"		0.1	0.1)
@@ -243,7 +243,7 @@ Model ("Golem")
 			aniAlias	("s_MagRunL"				1	"s_MagRunL"		0.0	0.0	M.	"s_FistRunL"					F)
 
 			aniAlias	("t_MagRunL_2_MagRun"		1	"s_MagRun"		0.0	0.0	M.	"t_FistRunL_2_FistRun"			F)
-			aniBlend	("t_MagRunR_2_MagRun"				"s_MagRun")
+			aniBlend	("t_MagRunR_2_MagRun"				"s_MagRun"		0.0	0.0)
 
 			aniAlias	("t_MagJumpB"				1	"s_MagRun"		0.1	0.1	M.	"t_FistJumpB"					F)
 
@@ -254,7 +254,7 @@ Model ("Golem")
 			aniAlias	("s_MagWalkL"				1	"s_MagWalkL"	0.0	0.0	M.	"s_FistWalkL"				F)
 
 			aniAlias	("t_MagWalkL_2_MagWalk"		1	"s_MagWalk"		0.0	0.0	M.	"t_FistWalkL_2_FistWalk"	F)
-			aniBlend	("t_MagWalkR_2_MagWalk"			"s_MagWalk")
+			aniBlend	("t_MagWalkR_2_MagWalk"			"s_MagWalk"		0.0	0.0)
 
 //	Mag-Walk Backwards Movement
 			aniBlend	("t_MagWalk_2_MagWalkBL"		"s_MagWalkBL"	0.1	0.1)
@@ -296,7 +296,7 @@ Model ("Golem")
 			aniAlias	("s_RunL"				1	"s_RunL"		0.0	0.0	M.	"s_FistRunL"					F)
 
 			aniAlias	("t_RunL_2_Run"			1	"s_Run"			0.0	0.0	M.	"t_FistRunL_2_FistRun"			F)
-			aniBlend	("t_RunR_2_Run"				"s_Run")
+			aniBlend	("t_RunR_2_Run"				"s_Run"		0.0	0.0)
 
 			aniAlias	("t_JumpB"				1	"s_Run"			0.1	0.1	M.	"t_FistJumpB"					F)
 
@@ -307,7 +307,7 @@ Model ("Golem")
 			aniAlias	("s_WalkL"				1	"s_WalkL"		0.0	0.0	M.	"s_FistWalkL"				F)
 
 			aniAlias	("t_WalkL_2_Walk"		1	"s_Walk"		0.0	0.0	M.	"t_FistWalkL_2_FistWalk"	F)
-			aniBlend	("t_WalkR_2_Walk"			"s_Walk")
+			aniBlend	("t_WalkR_2_Walk"			"s_Walk"		0.0	0.0)
 
 //	Walk Backwards Movement
 			aniBlend	("t_Walk_2_WalkBL"			"s_WalkBL"		0.1	0.1)
@@ -393,4 +393,5 @@ Model ("Golem")
 // kein Sleep Victim
 
 	}
+}
 // IceCube, IceWave

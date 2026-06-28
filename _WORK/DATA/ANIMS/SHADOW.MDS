@@ -140,8 +140,8 @@ Model ("Shadow")
 // TRANSITIONS MOVEMENT MODES
 /////////////////^
 	// Walk <-> Run
-			aniBlend	("t_FistRun_2_FistWalk"			"s_FistWalk")
-			aniBlend	("t_FistWalk_2_FistRun"			"s_FistRun")
+			aniBlend	("t_FistRun_2_FistWalk"			"s_FistWalk"	0.0	0.0)
+			aniBlend	("t_FistWalk_2_FistRun"			"s_FistRun"	0.0	0.0)
 
 			ani			("t_FistWalkL_2_FistRunL"	1	"s_FistRunL"	0.0	0.0	M.	"Sha_Trans_M01.asc"			F	16	28)
 			ani			("t_FistRunL_2_FistWalkL"	1	"s_FistWalkL"	0.0	0.0	M.	"Sha_Trans_M01.asc"			F	1	14)
@@ -214,7 +214,7 @@ Model ("Shadow")
 // TRANSITIONS 
 /////////////////
 			ani			("t_FistRunL_2_Jump"		1	"s_Jump"		0.2	0.1	M.	"Sha_Jump_M01.asc"			F	31	41)
-			aniAlias	("t_FistRunR_2_Jump"		1	"s_Jump"		0.2	0.1	M.	"t_FistRunL_2_Jump")
+			aniAlias	("t_FistRunR_2_Jump"		1	"s_Jump"		0.2	0.1	M.	"t_FistRunL_2_Jump"	F)
 			aniBlend	("t_Jump_2_FistRunL"			"s_FistRunL"	0.1	0.1)
 
 //////////////////////////
@@ -247,8 +247,8 @@ Model ("Shadow")
 			}
 
 	// TRANS FallDn->Fall
-			aniBlend	("t_FallDn_2_Fall"				"s_Fall")
-			aniBlend	("t_FallDn_2_FallB"				"s_FallB")
+			aniBlend	("t_FallDn_2_Fall"				"s_Fall"	0.0	0.0)
+			aniBlend	("t_FallDn_2_FallB"				"s_FallB"	0.0	0.0)
 
 	// Fall/Fallen
 			ani			("s_Fall"					1	"s_Fall"		0.1 0.0 MF	"Sha_FallDn_M01.asc"		F	0	35	FPS:10)
@@ -527,4 +527,5 @@ Model ("Shadow")
 			aniAlias	("s_Victim_Sle"				1	"s_Victim_Sle"			0.1	0.1	M.	"s_Sleep"			F)
 			aniAlias	("t_Victim_Sle_2_Stand"		1	""						0.0	0.2	M.	"t_Stand_2_Sleep"	R)
 
+}
 }

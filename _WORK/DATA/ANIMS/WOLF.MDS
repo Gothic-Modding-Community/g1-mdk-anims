@@ -59,7 +59,7 @@ Model ("Wolf")
 	//		}
 		
 		
-			aniAlias	("t_FistJumpB"				1	"s_FistRun"			0.0	0.0	M.	"t_StumbleB"	)
+			aniAlias	("t_FistJumpB"				1	"s_FistRun"			0.0	0.0	M.	"t_StumbleB"		F)
 		
 			
 	// Turning
@@ -159,7 +159,7 @@ Model ("Wolf")
 			ani			("t_FistRunStrafeL"			1	"t_FistRunStrafeL"		0.0	0.0	M.	"Wol_Jump_M01.asc"		F	61	77)
 			{
 			 	*eventSFX	(62	"WOL_AMBIENT_SHORT"	EMPTY_SLOT	)
-				*eventSFXGrnd	(72	"Turn	)
+				*eventSFXGrnd	(72	"Turn"	)
 			}
 			ani			("t_FistRunStrafeR"			1	"t_FistRunStrafeR"		0.0	0.0	M.	"Wol_Jump_M01.asc"		F	81	97)
 			{
@@ -416,3 +416,4 @@ Model ("Wolf")
 
 	}
 		
+}

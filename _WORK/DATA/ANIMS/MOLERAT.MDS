@@ -74,7 +74,7 @@ Model ("Molerat")
 			aniAlias	("s_FistWalkBL"					1	"s_FistWalkBL"	0.0	0.1	M.	"s_FistWalkL"				R)
 		// -----------------------------------------------------------------------------------------------------------------------------
 		// Loop -> Ambient
-			aniAlias	("t_FistWalkBL_2_FistWalk"		1	"s_FistWalk"	0.0	0.0	M:	"t_FistWalk_2_FistWalkL"	R)
+			aniAlias	("t_FistWalkBL_2_FistWalk"		1	"s_FistWalk"	0.0	0.0	M.	"t_FistWalk_2_FistWalkL"	R)
 			aniBlend	("t_FistWalkBR_2_FistWalk"			"s_FistWalk"	0.2	0.2)
 
 /////////////////////
@@ -284,8 +284,8 @@ Model ("Molerat")
 			ani			("t_SwimTurnR"					20	"t_SwimTurnR"	0.1	0.1	M.	"Mol_SwimTurnR_A01.asc"		F	1	20)
 
 	// Drown
-			aniBlend	("t_Swim_2_Dive"					"s_Dive")
-			aniBlend	("t_FallDn_2_Dive"					"s_Dive")
+			aniBlend	("t_Swim_2_Dive"					"s_Dive"		0.0	0.0)
+			aniBlend	("t_FallDn_2_Dive"					"s_Dive"		0.0	0.0)
 			ani			("s_Dive"						1	"s_Dive"		0.1	0.1	MF	"Mol_Drown_M01.asc"		F	0	0)
 			ani			("t_Dive_2_Drowned"				1	"s_Drowned"		0.0	0.1	MF	"Mol_Drown_M01.asc"		F	1	59	FPS:15)
 			ani			("s_Drowned"					1	"s_Drowned"		0.0	0.0	MF	"Mol_Drown_M01.asc"		F	60	60)
@@ -434,5 +434,6 @@ Model ("Molerat")
 			aniAlias	("t_Stand_2_Victim_Sle"		1	"s_Victim_Sle"			0.1	0.0	M.	"t_Stand_2_Sleep"	F)
 			aniAlias	("s_Victim_Sle"				1	"s_Victim_Sle"			0.1	0.1	M.	"s_Sleep"			F)
 			aniAlias	("t_Victim_Sle_2_Stand"		1	""						0.0	0.2	M.	"t_Sleep_2_Stand"	F)
+	}
 }
 
