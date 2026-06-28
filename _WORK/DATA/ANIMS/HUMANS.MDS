@@ -3183,7 +3183,7 @@ Model ("HuS")
 			ani			("t_Lab_S1_2_S0"			1	"s_Lab_S0"		0.1	0.1	M.	"Hum_AlPotion_Jue00.asc"		F	0	2)
 			ani			("s_Lab_S1"					1	"s_Lab_S1"		0.0	0.0	M.	"Hum_AlPotion_Jue00.asc"		F	0	369	FPS:10)
 
-/ ---------------------------------------------------------------------------------------------------------------
+// ---------------------------------------------------------------------------------------------------------------
 // TA_HerbAlchemy (Krautstampfer)
 			ani			("t_Herb_Stand_2_S0"		1	"s_Herb_S0"		0.1	0.0	M.	"Hum_AlHerb_Jue00.asc"		F	0	59	FPS:10)
 			{
@@ -3857,7 +3857,7 @@ Model ("HuS")
 //-----------------------
 // Intro-Cutscene
 	// Schritt zurück, torkeln, Gleichgewicht verlieren und nach hinten runterfallen
-	//		ani			("t_FallDnCliff"		1	"s_FallB"		0.0	0.0	M.	"Hum_FallBackCliff_M04.ASC"	F	0	122	FPS:10
+	//		ani			("t_FallDnCliff"		1	"s_FallB"		0.0	0.0	M.	"Hum_FallBackCliff_M04.ASC"	F	0	122	FPS:10)
 
 	// Luft schnappen
 	//		ani			("t_Gasp"				1	""				0.1	0.1	M.	"Hum_Verschnauf_Jue01.ASC"		F	1	209	FPS:10)
