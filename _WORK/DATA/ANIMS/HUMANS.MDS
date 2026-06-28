@@ -244,7 +244,7 @@ Model ("HuS")
 			ani		("t_Stand_2_JumpUpLow"		1   "s_JumpUpLow"				0.0 0.0 M.  "Hum_JumpUpLow_A11.asc" F   1	4)
  			ani		("s_JumpUpLow"              1   "t_JumpUpLow_2_Stand"		0.0 0.0 MF	"Hum_JumpUpLow_A11.asc" F   5	10)
 			{
-			//	*eventPFX		(10 "ZMODELLANDDUST" "BIP01 L Foot")
+			//	*eventPFX		(10 0 "ZMODELLANDDUST" "BIP01 L Foot")
 				*eventSFXGrnd	(10	"Run")
 			}
 
@@ -336,7 +336,7 @@ Model ("HuS")
 			{
 //				*eventSFX	(11	"Fallen")
 				*eventSFX	(12	"M_FALL_SMALL"	EMPTY_SLOT	)
-				*eventPFX	(12	 "ZMODELLANDDUST"	"Bip01"	)
+				*eventPFX	(12 0 "ZMODELLANDDUST"	"Bip01"	)
 				*eventMMStartAni (14	"T_HURT")
 				*eventMMStartAni (20	"S_NEUTRAL")
 			}
@@ -1972,7 +1972,7 @@ Model ("HuS")
 			aniComb		("s_BowAim"					1	"s_BowAim"		0.0	0.0	M.	"c_bow_"	9)
 
 // Shoot + Reload
-			aniBlend	("t_BowAim_2_BowShoot"			"s_BowShoot")
+			aniBlend	("t_BowAim_2_BowShoot"			"s_BowShoot"		0.0	0.0)
 			ani			("s_BowShoot"				1	"s_BowShoot"	0.0 0.0 M.	"Hum_BowAim.asc"		F	12	12)
 			{
 				*eventSFX		(12	"BowShoot")
@@ -2095,8 +2095,8 @@ Model ("HuS")
 // CROSSBOW TRANSITIONS
 //////////////////////////
 //	Movement-Modes
-			aniBlend	("t_CBowRun_2_CBowWalk"			"s_CBowWalk")
-			aniBlend	("t_CBowWalk_2_CBowRun"			"s_CBowRun")
+			aniBlend	("t_CBowRun_2_CBowWalk"			"s_CBowWalk"		0.0	0.0)
+			aniBlend	("t_CBowWalk_2_CBowRun"			"s_CBowRun"		0.0	0.0)
 
 			ani			("t_CBowRun_2_CBowSneak"	1	"s_CBowSneak"	0.1	0.1	M.	"Hum_CBowSneak.asc"			R	90	98)
 			aniAlias	("t_CBowSneak_2_CBowRun"	1	"s_CBowRun"		0.1	0.1	M.	"t_CBowRun_2_CBowSneak"		F)
@@ -2130,7 +2130,7 @@ Model ("HuS")
 
 
 // Shoot + Reload
-			aniBlend	("t_CBowAim_2_CBowShoot"		"s_CbowShoot")
+			aniBlend	("t_CBowAim_2_CBowShoot"		"s_CbowShoot"		0.0	0.0)
 			ani			("s_CBowShoot"				1	"s_CBowShoot"	0.0 0.0 M.	"Hum_CBowAim.asc"		F	6	6)
 			{
 				*eventMMStartAni	(6	"S_SHOOT"	"ZS_RIGHTHAND")
@@ -2913,8 +2913,8 @@ Model ("HuS")
 			aniAlias	("t_Ladder_S0_2_Stand"		1	""				0.0	0.0	MF	"t_Ladder_Stand_2_S0"		R)
 			ani			("t_Ladder_S0_2_S1"			1	"s_Ladder_S1"	0.0	0.0	MF	"Hum_LadderClimb_M03.asc"	F	15	45)
 			{
-				*eventSFX	(16	"Ladder_Step"	EMTPY_SLOT	)
-				*eventSFX	(31	"Ladder_Step"	EMTPY_SLOT	)
+				*eventSFX	(16	"Ladder_Step"	EMPTY_SLOT	)
+				*eventSFX	(31	"Ladder_Step"	EMPTY_SLOT	)
 			}
 			// 2m Leiter
 			aniAlias	("s_Ladder_S1"				1	"s_Ladder_S1"	0.0	0.0	MF	"s_Ladder_S0"				F)
@@ -2925,8 +2925,8 @@ Model ("HuS")
 			}
 			ani			("t_Ladder_Stand_2_S1"		1	"s_Ladder_S1"	0.2	0.0	MF	"Hum_LadderClimb_M03.asc"	F	67	95)
 			{
-				*eventSFX	(85	"Ladder_Step"	EMTPY_SLOT	)
-				*eventSFX	(90	"Ladder_Step"	EMTPY_SLOT	)
+				*eventSFX	(85	"Ladder_Step"	EMPTY_SLOT	)
+				*eventSFX	(90	"Ladder_Step"	EMPTY_SLOT	)
 			}
 			aniAlias	("t_Ladder_S1_2_S0"			1	"s_Ladder_S0"	0.0	0.0	MF	"t_Ladder_S0_2_S1"			R)
 			aniAlias	("t_Ladder_S1_2_S2"			1	"s_Ladder_S2"	0.0	0.0	MF	"t_Ladder_S0_2_S1"			F)
@@ -3313,7 +3313,7 @@ Model ("HuS")
 			ani			("s_BSANVIL_S1"				1	"s_BSANVIL_S1"		0.0	0.0	M.	"Hum_BSAnvil_Jue00.asc"		F	10	47)
 			ani			("t_BSANVIL_S1_2_S0"		1	"s_BSANVIL_S0"		0.0	0.0	M.	"Hum_BSAnvil_Jue00.asc"		R	4	9)
 			{
-				*eventTag(	(9	"DEF_EXCHANGE_ITEM"	"ZS_LEFTHAND"	"ItMiSwordbladehot")
+				*eventTag	(9	"DEF_EXCHANGE_ITEM"	"ZS_LEFTHAND"	"ItMiSwordbladehot")
 				*eventTag	(4	"DEF_REMOVE_ITEM")
 			}
 
@@ -3331,7 +3331,7 @@ Model ("HuS")
 			ani			("s_BSCOOL_S1"				1	"s_BSCOOL_S1"		0.0	0.0	M.	"Hum_BSCool_M01.asc"		F	10	50)
 			ani			("t_BSCOOL_S1_2_S0"			1	"s_BSCOOL_S0"		0.0	0.0	M.	"Hum_BSCool_M01.asc"		R	4	9)
 			{
-				*eventTag(	(9	"DEF_EXCHANGE_ITEM"	"ZS_LEFTHAND"	"ItMiSwordblade")
+				*eventTag	(9	"DEF_EXCHANGE_ITEM"	"ZS_LEFTHAND"	"ItMiSwordblade")
 				*eventTag	(4	"DEF_REMOVE_ITEM")
 			}
 
@@ -3349,7 +3349,7 @@ Model ("HuS")
 			ani			("s_BSSHARP_S1"				1	"s_BSSHARP_S1"		0.0	0.0	M.	"Hum_BSSharp_M01.asc"		F	15	80)
 			ani			("t_BSSHARP_S1_2_S0"		1	"s_BSSHARP_S0"		0.0	0.0	M.	"Hum_BSSharp_M01.asc"		R	4	14)
 			{
-				*eventTag(	(14	"DEF_EXCHANGE_ITEM"	"ZS_LEFTHAND"	"ItMw_1h_Sword_01")
+				*eventTag	(14	"DEF_EXCHANGE_ITEM"	"ZS_LEFTHAND"	"ItMw_1h_Sword_01")
 				*eventTag	(4	"DEF_REMOVE_ITEM")
 			}
 
@@ -3726,23 +3726,23 @@ Model ("HuS")
 	// PRACTICE MAGIC 2
 			ani	("t_practiceMagic2"					1		""			0.1	0.2	MR	"Hum_TrainSpell_A02.asc"	F	1	84	FPS:10)
 			{
-				*eventPFX	(26	  	"PracticeMagic_01a"	"Bip01 Head"	ATTACH		)
+				*eventPFX	(26 0	  	"PracticeMagic_01a"	"Bip01 Head"	ATTACH		)
 				*eventSFX	(26		"MFX_FIRESTORM_COLLIDE"				EMPTY_SLOT	)
 				
-				*eventPFX	(60	  	"PracticeMagic_01b"	"Bip01 Head"	ATTACH		)
+				*eventPFX	(60 0	  	"PracticeMagic_01b"	"Bip01 Head"	ATTACH		)
 				*eventSFX	(60		"MFX_THUNDERBALL_COLLIDE4"			EMPTY_SLOT	)
 			}
 			
 	// PRACTICE MAGIC 3
 			ani	("t_practiceMagic3"					1		""			0.1	0.2	MR	"Hum_TrainSpell2_A01.asc"	F	1	200	FPS:10)
 			{
-				*eventPFX	(20	  	"PracticeMagic_02a"	"Bip01 L Hand"	ATTACH		)
+				*eventPFX	(20 0	  	"PracticeMagic_02a"	"Bip01 L Hand"	ATTACH		)
 				*eventSFX	(20		"MFX_FIREBALL_COLLIDE1"				EMPTY_SLOT	)
 				
-				*eventPFX	(60	  	"PracticeMagic_02a"	"Bip01 R Hand"	ATTACH		)
+				*eventPFX	(60 0	  	"PracticeMagic_02a"	"Bip01 R Hand"	ATTACH		)
 				*eventSFX	(60		"MFX_FIREBALL_COLLIDE3"				EMPTY_SLOT	)
 				
-				*eventPFX	(100	"PracticeMagic_02b"	"Bip01"			ATTACH	)
+				*eventPFX	(100 0	"PracticeMagic_02b"	"Bip01"			ATTACH	)
 			}
 			
 	// PRACTICE MAGIC 4
@@ -3754,7 +3754,7 @@ Model ("HuS")
 				*eventPFXStop	(95	 1	)
 				*eventPFXStop	(95	 2	)
 				
-				*eventPFX	(95	  	"PracticeMagic_03"	"Bip01 R Hand"		ATTACH	)
+				*eventPFX	(95 0	  	"PracticeMagic_03"	"Bip01 R Hand"		ATTACH	)
 				*eventSFX	(95		"MFX_Thunderball_COLLIDE"				EMPTY_SLOT	)
 			}
 

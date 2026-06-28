@@ -312,8 +312,8 @@ Model ("Bab")
 			aniAlias	("t_Ladder_S0_2_Stand"	1	""				0.0	0.0	MF	"t_Ladder_Stand_2_S0"		R)
 			ani			("t_Ladder_S0_2_S1"		1	"s_Ladder_S1"	0.0	0.0	MF	"bab_LadderClimb.asc"		F	15	45)
 			{
-				*eventSFX	(16	"Ladder_Step"	EMTPY_SLOT	)
-				*eventSFX	(31	"Ladder_Step"	EMTPY_SLOT	)
+				*eventSFX	(16	"Ladder_Step"	EMPTY_SLOT	)
+				*eventSFX	(31	"Ladder_Step"	EMPTY_SLOT	)
 			}
 			// 2m Leiter
 			aniAlias	("s_Ladder_S1"			1	"s_Ladder_S1"	0.0	0.0	MF	"s_Ladder_S0"				F)
@@ -324,8 +324,8 @@ Model ("Bab")
 			}
 			ani			("t_Ladder_Stand_2_S1"	1	"s_Ladder_S1"	0.2	0.0	MF	"bab_LadderClimb.asc"		F	67	99)
 			{
-				*eventSFX	(85	"Ladder_Step"	EMTPY_SLOT	)
-				*eventSFX	(90	"Ladder_Step"	EMTPY_SLOT	)
+				*eventSFX	(85	"Ladder_Step"	EMPTY_SLOT	)
+				*eventSFX	(90	"Ladder_Step"	EMPTY_SLOT	)
 			}
 			aniAlias	("t_Ladder_S1_2_S0"		1	"s_Ladder_S0"	0.0	0.0	MF	"t_Ladder_S0_2_S1"			R)
 			aniAlias	("t_Ladder_S1_2_S2"		1	"s_Ladder_S2"	0.0	0.0	MF	"t_Ladder_S0_2_S1"			F)
