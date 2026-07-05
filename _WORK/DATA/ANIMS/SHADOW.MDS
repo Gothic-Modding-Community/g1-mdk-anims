@@ -516,7 +516,7 @@ Model ("Shadow")
 
 // Lightning, Chainlightning, Thunderbolt, Thunderball
 			ani			("t_Stand_2_Lightning_Victim"	1	"s_Lightning_Victim"	0.0	0.0	M.	"Sha_VicLightning_M01.asc"	F	0	7)
-			ani			("s_Lightning_Victim"			1	"s_Lightning_Victim"	0.0	0.0	M.	"Sha_VicLIghtning_M01.asc"	F	7	67)
+			ani			("s_Lightning_Victim"			1	"s_Lightning_Victim"	0.0	0.0	M.	"Sha_VicLightning_M01.asc"	F	7	67)
 
 // IceCube, IceWave
 			ani			("t_Stand_2_Freeze_Victim"	1	"s_Freeze_Victim"		0.1	0.0	M.	"Sha_Stumble_M01.asc"		F	0	3)

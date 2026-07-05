@@ -169,12 +169,12 @@ Model ("Bab")
 			aniBlend	("t_FallDn_2_FallB"			"s_FallB"		0.1	0.1)
 
 			aniAlias	("s_Fall"				1	"s_Fall"		0.0	0.0	MF	"s_FallDn"					F)
-			ani			("t_Fall_2_Fallen"		1	"s_Fallen"		0.0	0.0	M.	"Bab_FallDn_max01.ASC"		F	1	17)
+			ani			("t_Fall_2_Fallen"		1	"s_Fallen"		0.0	0.0	M.	"Bab_FallDn_max01.asc"		F	1	17)
 			{
 				*eventSFX	(5	"M_FALL_SMALL"	EMPTY_SLOT	)
 			}
-			ani			("s_Fallen"				1	"s_Fallen"		0.0	0.0	M.	"Bab_FallDn_max01.ASC"		F	18	18)
-			ani			("t_Fallen_2_Stand"		1	""				0.0	0.1	M.	"Bab_FallDn_max01.ASC"		F	19	46)
+			ani			("s_Fallen"				1	"s_Fallen"		0.0	0.0	M.	"Bab_FallDn_max01.asc"		F	18	18)
+			ani			("t_Fallen_2_Stand"		1	""				0.0	0.1	M.	"Bab_FallDn_max01.asc"		F	19	46)
 
 			aniAlias	("s_FallB"				1	"s_FallB"		0.0	0.0	MF	"s_FallDn"					F)
 			aniAlias	("t_FallB_2_FallenB"	1	"s_FallenB"		0.0	0.0	M.	"t_Fall_2_Fallen"			F)

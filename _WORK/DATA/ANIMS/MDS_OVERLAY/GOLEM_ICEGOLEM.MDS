@@ -13,7 +13,7 @@ Model ("Golem")
 	{
 
 //////////////////////////
-// NORMAL MOVEMENT (Für Icegolem)
+// NORMAL MOVEMENT (Fï¿½r Icegolem)
 //////////////////////////
 
 //	RUN
@@ -114,7 +114,7 @@ Model ("Golem")
 
 
 //////////////////////////
-// MAGIC MOVEMENT (Für Icegolem)
+// MAGIC MOVEMENT (Fï¿½r Icegolem)
 //////////////////////////
 
 //	Mag-RUN
@@ -175,7 +175,7 @@ Model ("Golem")
 			aniAlias	("t_Dead"					1	"s_Dead"		0.0 0.0 M.	"t_DeadB"				F)
 			aniAlias	("s_Dead"					1	"s_Dead"		0.0 0.0 M.	"s_DeadB"				F)
 
-			ani			("t_DeadB"					1	"s_DeadB"		0.4 0.0 M.	"Gol_Dead2_M02.ASC"		F	1	74)
+			ani			("t_DeadB"					1	"s_DeadB"		0.4 0.0 M.	"Gol_Dead2_M02.asc"		F	1	74)
 			{
 				*eventPFX	(4	1	"GolemDust"	"BIP01 R HAND")
 

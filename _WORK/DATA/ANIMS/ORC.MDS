@@ -831,7 +831,7 @@ Model ("Orc")
 ///////////////////////
 
 //	2h-RUN
-			ani			("s_2hRun"					1	"s_2hRun"		0.1 0.1 MI	"Orc_1hRunT2_jue02.asc"			F	0	0)
+			ani			("s_2hRun"					1	"s_2hRun"		0.1 0.1 MI	"Orc_1hRunT2_Jue02.asc"			F	0	0)
 			ani			("t_2hRun_2_2hRunL"			1	"s_2hRunL"		0.1	0.0	M.	"Orc_1hRunT2_Jue02.asc"			F	1	11)
 			ani			("s_2hRunL"					1	"s_2hRunL"		0.0	0.0	M.	"Orc_1hRunT2_Jue02.asc"			F	12	31)
 			{
@@ -1345,7 +1345,7 @@ Model ("Orc")
 
 // ---------------------------------------------------------------------------------------------------------------
 // ALARMHORN (Item)
-			ani			("t_HORN_Stand_2_S0"		1	"s_HORN_S0"		0.2	0.0	M.	"Orc_Alarmhorn_jue02.asc"		F	0	5)
+			ani			("t_HORN_Stand_2_S0"		1	"s_HORN_S0"		0.2	0.0	M.	"Orc_Alarmhorn_Jue02.asc"		F	0	5)
 			{
 				*eventTag	(0	"DEF_INSERT_ITEM"	"ZS_RIGHTHAND")
 			}

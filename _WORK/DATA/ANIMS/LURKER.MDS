@@ -32,7 +32,7 @@ Model ("Lurker")
 			}
 
 	// Start Running
-			ani			("t_FistRun_2_FistRunL"			1	"s_FistRunL"	0.0	0.0	M.	"Lur_Run_A01.ASC"		F	1	9)
+			ani			("t_FistRun_2_FistRunL"			1	"s_FistRunL"	0.0	0.0	M.	"Lur_Run_A01.asc"		F	1	9)
 
 	// Cycle
 			ani			("s_FistRunL"					1	"s_FistRunL"	0.0	0.1	M.	"Lur_Run_A01.asc"		F	10	29)
@@ -57,7 +57,7 @@ Model ("Lurker")
 			aniAlias	("s_FistWalk"					1	"s_FistWalk"	0.0	0.0	M.	"s_FistRun"					F)
 
 	// Start Walking
-			ani			("t_FistWalk_2_FistWalkL"		1	"s_FistWalkL"	0.0	0.0	M.	"Lur_Walk_Jue00.ASC"		F	1	19)
+			ani			("t_FistWalk_2_FistWalkL"		1	"s_FistWalkL"	0.0	0.0	M.	"Lur_Walk_Jue00.asc"		F	1	19)
 
 	// Cycle
 			ani			("s_FistWalkL"					1	"s_FistWalkL"	0.0	0.0	M.	"Lur_Walk_Jue00.asc"		F	20	59)
@@ -124,7 +124,7 @@ Model ("Lurker")
 //	aus dem Rennen direkt Springen
 			ani			("t_FistRunL_2_Jump"			1	"s_Jump"		0.3	0.0	MF	"Lur_Jump_M01.asc"			F	6	16)
 			aniAlias	("t_FistRunR_2_Jump"			1	"s_Jump"		0.0	0.0	MF	"t_FistRunL_2_Jump"			F)
-//	nach dem Sprung direkt weiterrennen, we nn CursorUp weiterhin gedrückt
+//	nach dem Sprung direkt weiterrennen, we nn CursorUp weiterhin gedrï¿½ckt
 			ani			("t_Jump_2_FistRunL"			1	"s_FistRunL"	0.0	0.3	MF	"Lur_Jump_M01.asc"			F	18	23)
 			{
 				*eventSFX	(20	"M_FALL_SMALL"	EMPTY_SLOT	)
@@ -141,7 +141,7 @@ Model ("Lurker")
 			{
 				*eventSFX	(23	"M_FALL_SMALL"	EMPTY_SLOT	)
 			}
-	//	JumpUpLow	(Ohne Benutzung der Hände, rechter Fuß setzt zuerst auf)
+	//	JumpUpLow	(Ohne Benutzung der Hï¿½nde, rechter Fuï¿½ setzt zuerst auf)
 	//      ani1: Schwung holen, ani2: Flugphase, ani3: Kontakt mit Kante
 			ani			("t_Stand_2_JumpUpLow"		1	"s_JumpUpLow"			0.1	0.0	M.	"Lur_JumpUpLow_M01.asc"	F	0	8)
 			ani			("s_JumpUpLow"				1	"t_JumpUpLow_2_Stand"	0.0	0.0	MF	"Lur_JumpUpLow_M01.asc"	F	8	12)
@@ -243,7 +243,7 @@ Model ("Lurker")
 			aniBlend	("t_DiveF_2_Swim"				"s_Swim"		0.2	0.2)
 
 
-//	DROWN (Lurker ertrinkt zwar nie, könnte aber allgemein für Sterben unter Wasser benutzt werden)
+//	DROWN (Lurker ertrinkt zwar nie, kï¿½nnte aber allgemein fï¿½r Sterben unter Wasser benutzt werden)
 			ani			("t_Dive_2_Drowned"			1	"s_Drowned"		0.3	0.0	MF	"Lur_Drown_M01.asc"				F	1	54)
 			ani			("s_Drowned"				1	"s_Drowned"		0.0	0.0	MF	"Lur_Drown_M01.asc"				F	55	55)
 
@@ -287,7 +287,7 @@ Model ("Lurker")
 // UMSEHEN / ZEIGEN
 //////////////////////////
 // LOOK Autoaiming
-// Seitenwinkel: +/- 60°	Höhenwinkel: +/- 45°
+// Seitenwinkel: +/- 60ï¿½	Hï¿½henwinkel: +/- 45ï¿½
 			ani			("c_look_1"				9	""				0.0	0.0	.	"Lurker_Look_KP01.asc"	F	0	0)
 			ani			("c_look_2"				9	""				0.0	0.0	.	"Lurker_Look_KP01.asc"	F	1	1)
 			ani			("c_look_3"				9	""				0.0	0.0	.	"Lurker_Look_KP01.asc"	F	2	2)
@@ -321,7 +321,7 @@ Model ("Lurker")
 				*eventTag	(0	"DEF_HIT_LIMB"		"BIP01 L HAND")
 			}
 
-			ani			("s_FistAttack"			1	"s_FistAttack"		0.0	0.0	M.	"Lur_attack_M01.asc"		F	0	20)			
+			ani			("s_FistAttack"			1	"s_FistAttack"		0.0	0.0	M.	"Lur_Attack_M01.asc"		F	0	20)			
 			{
 				*eventTag	(0	"DEF_HIT_LIMB"		"BIP01 L HAND")
 				*eventTag	(0	"DEF_OPT_FRAME"		"6")
@@ -336,7 +336,7 @@ Model ("Lurker")
 				*eventTag	(0	"DEF_HIT_LIMB"		"BIP01 L PONYTAIL1")
 			}
 
-	// während des Laufens zuschlagen
+	// wï¿½hrend des Laufens zuschlagen
 			ani			("t_FistAttackMove"		2	""					0.2	0.2	M.	"Lur_AttackMove_M01.ASC"	F	1	15)	
 			{
 				*eventTag	(0 "DEF_HIT_LIMB"	"BIP01 L HAND")

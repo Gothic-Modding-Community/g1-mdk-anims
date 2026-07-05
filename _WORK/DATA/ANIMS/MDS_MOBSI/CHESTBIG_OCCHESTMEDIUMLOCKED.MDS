@@ -14,25 +14,25 @@ Model ("CHESTBIG_OCCHESTMEDIUMLOCKED")
 	{
 // geschlossene Truhe
 			ani			("s_S0"					1	"s_S0"	0.0	0.0	M.	"CHESTMED_USE.asc"	F	20	20)
-// Truhe öffnen 
-			ani			("t_S0_2_S1"			1	"s_S1"	0.0	0.0	M.	"CHESTMED_USE.ASC"	F	50	79)
+// Truhe ï¿½ffnen 
+			ani			("t_S0_2_S1"			1	"s_S1"	0.0	0.0	M.	"CHESTMED_USE.asc"	F	50	79)
 			{
 				*eventSFX	(50	"chest_try")
 				*eventSFX	(55	"chest_open")
 			}
 // offene Truhe
 			ani			("s_S1"					1	"s_S1"	0.0	0.0	M.	"CHESTMED_USE.asc"	F	80	80)
-// Truhe schließen
+// Truhe schlieï¿½en
 			ani			("t_S1_2_S0"			1	"s_S0"	0.0	0.0	M.	"CHESTMED_USE.asc"	R	50	79)
 			{
 				*eventSFX	(78	"chest_close")
 			}
-// Truhenschloß aufschließen/knacken
+// Truhenschloï¿½ aufschlieï¿½en/knacken
 			ani			("t_S0_Unlock"			1	"s_S0"	0.0	0.0	M.	"CHESTMED_USE_LOCKED.asc"			F	21	49)
 			{
 				*eventSFX	(30	"chest_unlock")
 			}
-// Truhenschloß abschließen
+// Truhenschloï¿½ abschlieï¿½en
 			aniAlias	("t_S0_Lock"			1	"s_S0"	0.0	0.0	M.	"t_S0_Unlock"					R)
 // Scheitern des Versuchs
 			ani			("t_S0_Try"				1	"s_S0"	0.0	0.0	M.	"CHESTMED_USE.asc"			F	96	124)
