@@ -321,15 +321,15 @@ Model ("Wolf")
 			ani			("c_FistAt1Step_3"			1	""				0.0	0.0	.	"Wol_Attack_M01.asc"	F	46	62)
 			aniComb		("t_FistAttackC"			1	""				0.0	0.0	M.	"c_FistAt1Step_"	3)
 			{
-				*eventTag	(0	"DEF_OPT_FRAME"		"8")
+				*eventTag	(8	"DEF_OPT_FRAME"		"8")
 			}
 
 			ani			("s_FistAttack"				1	"s_FistAttack"	0.1	0.1	M.	"Wol_Attack_Jue00.asc"	F	1	19)
 			{
-				*eventTag	(0	"DEF_OPT_FRAME"		"9")
-				*eventTag	(0	"DEF_HIT_END"		"19")
-				*eventTag	(0	"DEF_WINDOW"		"9	15")
-//				*eventTag	(0	"DEF_DIR"			"U")
+				*eventTag	(1	"DEF_OPT_FRAME"		"9")
+				*eventTag	(1	"DEF_HIT_END"		"19")
+				*eventTag	(1	"DEF_WINDOW"		"9	15")
+//				*eventTag	(1	"DEF_DIR"			"U")
 				*eventSFX	(2	"WOL_ATTACK"	EMPTY_SLOT	)
 			}
 
@@ -337,8 +337,8 @@ Model ("Wolf")
 			
 			ani			("t_FistAttackMove"			2	""				0.2	0.2	M.	"Wol_SpecAttack1_KS01.ASC"	F	7	24)			
 			{
-				*eventTag	(0 "DEF_HIT_LIMB"	"BIP01 HEAD")
-				*eventTag	(0 "DEF_OPT_FRAME"	"10")
+				*eventTag	(7 "DEF_HIT_LIMB"	"BIP01 HEAD")
+				*eventTag	(7 "DEF_OPT_FRAME"	"10")
 				*eventSFX	(13	"WOL_ATTACK"	EMPTY_SLOT	)
 			}
 

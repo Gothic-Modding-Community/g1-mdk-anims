@@ -210,11 +210,11 @@ Model ("Troll")
 //	Attacks
 			ani			("s_FistAttack"				1	"s_FistAttack"	0.0 0.0 M.	"Tro_Attack_M01.asc"	F	1	49)
 			{
-				*eventTag	(0	"DEF_HIT_LIMB"		"BIP01 R HAND")
-				*eventTag	(0	"DEF_OPT_FRAME"		"32")
-				*eventTag	(0	"DEF_HIT_END"		"48")
-				*eventTag	(0	"DEF_WINDOW"		"32	48")
-//				*eventTag	(0	"DEF_DIR"			"O")
+				*eventTag	(1	"DEF_HIT_LIMB"		"BIP01 R HAND")
+				*eventTag	(1	"DEF_OPT_FRAME"		"32")
+				*eventTag	(1	"DEF_HIT_END"		"48")
+				*eventTag	(1	"DEF_WINDOW"		"32	48")
+//				*eventTag	(1	"DEF_DIR"			"O")
 				*eventSFX	(15	"TRO_FISTWOOSH"	EMPTY_SLOT	)
 				*eventSFX	(25	"TRO_ATTACK"	EMPTY_SLOT	)
 			}
@@ -277,8 +277,8 @@ Model ("Troll")
 			ani			("r_ScratchBelly"			2	""				0.0	0.0	M.	"Tro_Random_M01.asc"		F	0	80	FPS:12.5)
 			{
 				*eventSFX	(1	"TRO_AMBIENT"	EMPTY_SLOT	)
-				*eventSFX	(33	"SCRATCH"	EMPTY_SLOT	)
 				*eventSFX	(15	"SCRATCH"	EMPTY_SLOT	)
+				*eventSFX	(33	"SCRATCH"	EMPTY_SLOT	)
 				*eventSFX	(44	"SCRATCH"	EMPTY_SLOT	)
 				*eventSFX	(53	"SCRATCH"	EMPTY_SLOT	)
 			}

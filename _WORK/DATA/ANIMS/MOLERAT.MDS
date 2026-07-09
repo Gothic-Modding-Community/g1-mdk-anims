@@ -106,14 +106,14 @@ Model ("Molerat")
 // FIST-RUN
 			ani			("t_FistRunStrafeL"				1	"t_FistRunStrafeL"	0.0	0.2	M.	"Mol_StrafeL_jue01.asc"	F	1	16)
 			{
-				*eventSFX	(7	"MOL_AMBIENT_SHORT"	EMPTY_SLOT	)
 				*eventSFXGrnd	(5	"Turn"	)
+				*eventSFX	(7	"MOL_AMBIENT_SHORT"	EMPTY_SLOT	)
 				*eventSFXGrnd	(15	"Turn"	)
 			}
 			ani			("t_FistRunStrafeR"				1	"t_FistRunStrafeR"	0.0	0.2	M.	"Mol_StrafeR_jue01.asc"	F	1	16)
 			{
-				*eventSFX	(7	"MOL_AMBIENT_SHORT"	EMPTY_SLOT	)
 				*eventSFXGrnd	(5	"Turn"	)
+				*eventSFX	(7	"MOL_AMBIENT_SHORT"	EMPTY_SLOT	)
 				*eventSFXGrnd	(15	"Turn"	)
 			}
 // -------------------------------------------------------------------------------------------------------------------------------------
@@ -335,18 +335,18 @@ Model ("Molerat")
 ///////////////////////////
 			ani			("s_FistAttack"			1	"s_FistAttack"	0.1	0.0	M.	"Mol_attack_M03.asc"		F	1	19)
 			{
-				*eventTag (0	"DEF_HIT_LIMB"	"BIP01 PONYTAIL1")
-				*eventTag (0	"DEF_OPT_FRAME"	"6")
-				*eventTag (0	"DEF_HIT_END"	"18")
-				*eventTag (0	"DEF_WINDOW"	"6 18")
+				*eventTag (1	"DEF_HIT_LIMB"	"BIP01 PONYTAIL1")
+				*eventTag (1	"DEF_OPT_FRAME"	"6")
+				*eventTag (1	"DEF_HIT_END"	"18")
+				*eventTag (1	"DEF_WINDOW"	"6 18")
 				*eventSFX	(5	"MOL_ATTACK"	EMPTY_SLOT	)
 			}
 
 			// während des Laufens zuschlagen
 			ani			("t_FistAttackMove"		2	""				0.2	0.2	M.	"Mol_Jump_Jue01.asc"		F	5	13)
 			{
-				*eventTag	(0 "DEF_HIT_LIMB"	"BIP01 HEAD")
-				*eventTag	(0 "DEF_OPT_FRAME"	"4")
+				*eventTag	(5 "DEF_HIT_LIMB"	"BIP01 HEAD")
+				*eventTag	(5 "DEF_OPT_FRAME"	"4")
 				*eventSFX	(6	"MOL_ATTACK"	EMPTY_SLOT	)
 			}
 			

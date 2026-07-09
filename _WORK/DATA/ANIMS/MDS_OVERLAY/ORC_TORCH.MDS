@@ -115,8 +115,8 @@ Model ("Orc")
 			}
 			ani			("t_RunStrafeR"			1	"s_Run"			0.1	0.1	M.	"Orc_Torch_RunStrafeL_R_A01.asc"		F	15	30	)
 			{
-				*eventSFXGrnd	(6	"Run")
-				*eventSFXGrnd	(12	"Run")
+				*eventSFXGrnd	(19	"Run")
+				*eventSFXGrnd	(25	"Run")
 			}
 
 			aniAlias	("t_WalkStrafeL"		1	"s_Walk"		0.1	0.1	M.	"t_RunStrafeL"		F)

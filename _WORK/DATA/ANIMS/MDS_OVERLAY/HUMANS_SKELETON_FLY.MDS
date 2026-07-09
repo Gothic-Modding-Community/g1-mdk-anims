@@ -119,12 +119,12 @@ Model ("HuS")
 
 			ani			("s_FistAttack"				1	"s_FistAttack"	0.0	0.0	M.	"Ske_Fly_A02.asc"		F	61	79)
 			{
-				*eventTag	(0	"DEF_HIT_LIMB"		"BIP01 R HAND")
-				*eventTag	(0	"DEF_OPT_FRAME"		"70")
+				*eventTag	(61	"DEF_HIT_LIMB"		"BIP01 R HAND")
+				*eventTag	(61	"DEF_OPT_FRAME"		"70")
 
-				*eventTag	(0 	 "DEF_HIT_END"		"79")
-				*eventTag	(0 	 "DEF_WINDOW"		"70 79")
-//				*eventTag	(0 	 "DEF_DIR" 			"O")
+				*eventTag	(61 	 "DEF_HIT_END"		"79")
+				*eventTag	(61 	 "DEF_WINDOW"		"70 79")
+//				*eventTag	(61 	 "DEF_DIR" 			"O")
 				
 				*eventSFX	(62	"WHOOSH"			EMPTY_SLOT	)
 			}

@@ -243,9 +243,9 @@ Model ("Bab")
 			{
 				*eventPFX	(43	1	"SOAPFOAM"	"BIP01 L Finger0"	ATTACH	)
 				*eventPFX	(46	2	"SOAPFOAM"	"BIP01 R Finger0"	ATTACH	)
+				*eventSFX	(50	"BAB_SIGH")
 				*eventPFXStop	(112	1	)
 				*eventPFXStop	(115	2	)
-				*eventSFX	(50	"BAB_SIGH")				
 			}
 			aniAlias	("t_BRUSH_S1_2_S0"		1	"s_BRUSH_S0"	0.0	0.0	M.	"t_BRUSH_S0_2_S1"			R)
 
@@ -445,9 +445,10 @@ Model ("Bab")
 				*eventMMStartAni (6	"S_NEUTRAL")
 
 				*eventPFX	(86		1	"SOAPFOAM"	"BIP01 SPINE1"	ATTACH	)
-				*eventPFX	(130	2	"SOAPFOAM"	"BIP01 SPINE"	ATTACH	)
 	
 				*eventPFXStop	(120	1)
+
+				*eventPFX	(130	2	"SOAPFOAM"	"BIP01 SPINE"	ATTACH	)
 
 				*eventMMStartAni (134	"S_MOUTHOPEN")
 

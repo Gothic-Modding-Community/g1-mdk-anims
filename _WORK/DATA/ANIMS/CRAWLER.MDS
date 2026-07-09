@@ -44,8 +44,8 @@ Model ("Crawler")
 			ani			("s_FistRunL"				1	"s_FistRunL"	0.0	0.0	M.	"Crw_Run_M02.asc"		F	5	15)
 			{
 				*eventSFXGrnd	(5	"Sneak")
-				*eventSFXGrnd	(10	"Sneak")
 				*eventSFX	(6	"CRW_AMBIENT_SHORT"	EMPTY_SLOT	)
+				*eventSFXGrnd	(10	"Sneak")
 			}
 
 
@@ -179,8 +179,8 @@ Model ("Crawler")
 			ani			("t_Fall_2_Fallen"			1	"s_Fallen"		0.0 0.0 M.	"Crw_Fall_M01.asc"		F	 20	37)
 			{
 				*eventSFXGrnd	(27	"Run"	)
-				*eventSFXGrnd	(37	"Run"	)
 				*eventSFX	(28	"M_FALL_SMALL"	EMPTY_SLOT	)
+				*eventSFXGrnd	(37	"Run"	)
 			}
 			ani			("s_Fallen"					1	"s_Fallen"		0.0 0.0 M.	"Crw_Fall_M01.asc"		F	 38	38)
 			ani			("t_Fallen_2_Stand"			1	""				0.0 0.2 M.	"Crw_Fall_M01.asc"		F	 39	64)
@@ -298,8 +298,8 @@ Model ("Crawler")
 	// während des Laufens zuschlagen
 			ani			("t_FistAttackMove"		2	""				0.2	0.2	M.	"Crw_AttackMove_M01.ASC"	F	1	29)	
 			{
-				*eventTag	(0 "DEF_HIT_LIMB"	"BIP01 R CLAW2")
-				*eventTag	(0 "DEF_OPT_FRAME"	"16")
+				*eventTag	(1 "DEF_HIT_LIMB"	"BIP01 R CLAW2")
+				*eventTag	(1 "DEF_OPT_FRAME"	"16")
 				*eventSFX	(2	"CRW_ATTACK"	EMPTY_SLOT	)
 			}
 			

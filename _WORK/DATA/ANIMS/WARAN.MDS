@@ -36,8 +36,8 @@ Model ("Waran")
 	// Run-Cycle
 			ani			("s_FistRunL"				1	"s_FistRunL"		0.0	0.0	M.	"waran_run_KM01.asc"		F	9	18)
 			{
-				*eventSFX	(10	"WAR_AMBIENT_SHORT"	EMPTY_SLOT	)
 				*eventSFXGrnd   ( 9     "Sneak"     )
+				*eventSFX	(10	"WAR_AMBIENT_SHORT"	EMPTY_SLOT	)
 				*eventSFXGrnd   ( 15     "Sneak"     )
 			}
 	// End Running
@@ -314,11 +314,11 @@ Model ("Waran")
 //	Attacks  
 			ani			("s_FistAttack"			1	"s_FistAttack"	0.0 0.0 M.	"waran_attack_M01.asc"			F	1	29)
 			{
-				*eventTag	(0	"DEF_HIT_LIMB"		"BIP01 TONGUE04")
-				*eventTag	(0	"DEF_OPT_FRAME"		"15")
-				*eventTag	(0	"DEF_HIT_END"		"29")
-				*eventTag	(0	"DEF_WINDOW"		"15	29")
-//				*eventTag	(0	"DEF_DIR"			"O")
+				*eventTag	(1	"DEF_HIT_LIMB"		"BIP01 TONGUE04")
+				*eventTag	(1	"DEF_OPT_FRAME"		"15")
+				*eventTag	(1	"DEF_HIT_END"		"29")
+				*eventTag	(1	"DEF_WINDOW"		"15	29")
+//				*eventTag	(1	"DEF_DIR"			"O")
 				*eventSFXGrnd   ( 9     "Sneak"     )
 				*eventSFX       ( 13     "WAR_ATTACK"      EMPTY_SLOT     )
 				*eventSFXGrnd   ( 14     "Sneak"     )

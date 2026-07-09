@@ -96,19 +96,19 @@ Model ("Zom")
 //	STRAFING
 			ani			("t_FistRunStrafeL"				1	"t_FistRunStrafeL"	0.0	0.0	M.	"Zom_StrafeL_M01.asc"	F	0	45)
 			{
+				*eventSFX	(1	"ZOM_AMBIENT"	EMPTY_SLOT	)
 //				*eventSFXGrnd	(5	"Run")
 //				*eventSFXGrnd	(13	"Run")
 				*eventSFXGrnd	(22	"Turn")
 //				*eventSFXGrnd	(26	"Run")
-				*eventSFX	(1	"ZOM_AMBIENT"	EMPTY_SLOT	)
 			}
 			ani			("t_FistRunStrafeR"				1	"t_FistRunStrafeR"	0.0	0.0	M.	"Zom_StrafeR_M01.asc"	F	0	45)
 			{
+				*eventSFX	(1	"ZOM_AMBIENT"	EMPTY_SLOT	)
 //				*eventSFXGrnd	(5	"Run")
 //				*eventSFXGrnd	(13	"Run")
 				*eventSFXGrnd	(22	"Turn")
 //				*eventSFXGrnd	(26	"Run")
-				*eventSFX	(1	"ZOM_AMBIENT"	EMPTY_SLOT	)
 			}
 
 			aniAlias	("t_FistWalkStrafeL"			1	"t_FistWalkStrafeL"	0.0	0.0	M.	"t_FistRunStrafeL"		F)
@@ -179,8 +179,8 @@ Model ("Zom")
 				*eventPFX		(20	 4	"MFX_DESTROYUNDEAD_SOUL_CLOUD"	"BIP01 L Foot"		ATTACH	)
 				*eventPFX		(25	 5	"MFX_DESTROYUNDEAD_SOUL_CLOUD"	"BIP01 R Foot"		ATTACH	)
 				*eventPFX		(30	 6	"MFX_DESTROYUNDEAD_SOUL_CLOUD"	"BIP01 Head"		ATTACH	)
-				*eventPFX		(35	 7	"MFX_DESTROYUNDEAD_SOUL_CLOUD"	"BIP01 L UpperArm"	ATTACH	)
 				*eventSFX	(33	"M_FALL_SMALL"	EMPTY_SLOT	)
+				*eventPFX		(35	 7	"MFX_DESTROYUNDEAD_SOUL_CLOUD"	"BIP01 L UpperArm"	ATTACH	)
 				*eventPFX		(40	 8	"MFX_DESTROYUNDEAD_SOUL_CLOUD"	"BIP01 R UpperArm"	ATTACH	)
 				*eventPFX		(45	 9	"MFX_DESTROYUNDEAD_SOUL_CLOUD"	"BIP01"				ATTACH	)
 			}
@@ -190,8 +190,8 @@ Model ("Zom")
 
 			ani			("t_DeadB"						1	"s_DeadB"		0.1	0.0	M.	"Zom_DeadB_M01.asc"		F	1	159	FPS:15)
 			{
-				*eventSFX	(2	"ZOM_DIE"	EMPTY_SLOT	)
 			    *eventPFX		(1	 1	"MFX_DESTROYUNDEAD_SOUL_BACK"	"BIP01 SPINE2"				ATTACH	)
+				*eventSFX	(2	"ZOM_DIE"	EMPTY_SLOT	)
 			    *eventPFX		(10	 2	"MFX_DESTROYUNDEAD_SOUL_CLOUD"	"BIP01 L Hand"		ATTACH	)
 				*eventPFX		(20	 3	"MFX_DESTROYUNDEAD_SOUL_CLOUD"	"BIP01 R Hand"		ATTACH	)
 				*eventPFX		(30	 4	"MFX_DESTROYUNDEAD_SOUL_CLOUD"	"BIP01 L Foot"		ATTACH	)
@@ -239,19 +239,19 @@ Model ("Zom")
 //////////////////////////
 			ani			("s_FistAttack"					1	"s_FistAttack"	0.0	0.0	M.	"Zom_Attack_Jue01.asc"		F	1	29)
 			{
-				*eventTag	(0	"DEF_HIT_LIMB"	"BIP01 R HAND")
-				*eventTag	(0	"DEF_OPT_FRAME"	"18")
-				*eventTag	(0	"DEF_HIT_END"	"29")
-				*eventTag	(0	"DEF_WINDOW"	"18	29")
-//				*eventTag	(0	"DEF_DIR"		"O")
+				*eventTag	(1	"DEF_HIT_LIMB"	"BIP01 R HAND")
+				*eventTag	(1	"DEF_OPT_FRAME"	"18")
+				*eventTag	(1	"DEF_HIT_END"	"29")
+				*eventTag	(1	"DEF_WINDOW"	"18	29")
+//				*eventTag	(1	"DEF_DIR"		"O")
 				*eventSFX	(10	"ZOM_ATTACK"	EMPTY_SLOT	)
 			}
 
 	// während des Laufens zuschlagen
 			ani			("t_FistAttackMove"				2	""				0.2	0.2	M.	"Zom_AttackMove_M01.asc"	F	1	29)
 			{
-				*eventTag	(0 "DEF_HIT_LIMB"	"BIP01 R HAND")
-				*eventTag	(0 "DEF_OPT_FRAME"	"18")
+				*eventTag	(1 "DEF_HIT_LIMB"	"BIP01 R HAND")
+				*eventTag	(1 "DEF_OPT_FRAME"	"18")
 				*eventSFX	(10	"ZOM_ATTACK"	EMPTY_SLOT	)
 			}
 

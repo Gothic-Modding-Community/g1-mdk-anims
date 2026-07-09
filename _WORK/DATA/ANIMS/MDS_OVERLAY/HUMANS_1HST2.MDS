@@ -141,11 +141,11 @@ Model ("HuS")
 ///////////////////////
 			ani			("s_1hAttack"				1	"s_1hAttack"	0.0	0.1	M.	"Hum_1hAttackComboT3_M05.asc"	F	1	114)
 			{
-				*eventTag		(0 "DEF_HIT_LIMB"	"ZS_RIGHTHAND")
-				*eventTag		(0 "DEF_OPT_FRAME"	"4 36 73 107") 
-				*eventTag		(0 "DEF_HIT_END"	"31 63 95 113")
-				*eventTag		(0 "DEF_WINDOW"		"10 33 42 65 78 97 110 113")
-//				*eventTag		(0 "DEF_DIR"		"RLOL")
+				*eventTag		(1 "DEF_HIT_LIMB"	"ZS_RIGHTHAND")
+				*eventTag		(1 "DEF_OPT_FRAME"	"4 36 73 107")
+				*eventTag		(1 "DEF_HIT_END"	"31 63 95 113")
+				*eventTag		(1 "DEF_WINDOW"		"10 33 42 65 78 97 110 113")
+//				*eventTag		(1 "DEF_DIR"		"RLOL")
 
 				*eventSFX		(4	"Whoosh"	EMPTY_SLOT	)
 				*eventSFX		(72	"BACK"	EMPTY_SLOT	)
@@ -164,19 +164,19 @@ Model ("HuS")
 	// L/R-Schlag Loop	
 			ani			("t_1hAttackL"					1	""	0.0	0.2	M.	"Hum_1hAttackT3_M03.asc"		F	1	20)
 			{
-				*eventTag		(0 "DEF_HIT_LIMB"	"ZS_RIGHTHAND")
-				*eventTag		(0 "DEF_OPT_FRAME"	"3")
-				*eventTag		(0 "DEF_HIT_END"	"19")
-				*eventTag		(0 "DEF_WINDOW"		"8 19")
+				*eventTag		(1 "DEF_HIT_LIMB"	"ZS_RIGHTHAND")
+				*eventTag		(1 "DEF_OPT_FRAME"	"3")
+				*eventTag		(1 "DEF_HIT_END"	"19")
+				*eventTag		(1 "DEF_WINDOW"		"8 19")
 
 				*eventSFX		(5	"Whoosh"	EMPTY_SLOT	)
 			}
 			ani			("t_1hAttackR"					1	""	0.0	0.1	M.	"Hum_1hAttackT3_M03.asc"		F	21	40)
 			{
-				*eventTag		(0 "DEF_HIT_LIMB"	"ZS_RIGHTHAND")
-				*eventTag		(0 "DEF_OPT_FRAME"	"3")
-				*eventTag		(0 "DEF_HIT_END"	"19")
-				*eventTag		(0 "DEF_WINDOW"		"8 19")
+				*eventTag		(21 "DEF_HIT_LIMB"	"ZS_RIGHTHAND")
+				*eventTag		(21 "DEF_OPT_FRAME"	"23")
+				*eventTag		(21 "DEF_HIT_END"	"39")
+				*eventTag		(21 "DEF_WINDOW"		"28 39")
 
 				*eventSFX		(25	"Whoosh"	EMPTY_SLOT	)
 			}
@@ -184,7 +184,7 @@ Model ("HuS")
 	// Parade
 			ani			("t_1hParade_O"				1	""		0.0	0.0	M.	"Hum_1hParadeT3_M01.asc"	F	1	29)
 			{
-				*eventTag		(0 "DEF_WINDOW"		"1 27")
+				*eventTag		(1 "DEF_WINDOW"		"1 27")
 				*eventSFX		(2	"D_PARADE"	EMPTY_SLOT	)
 			}
 

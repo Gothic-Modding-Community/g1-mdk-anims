@@ -37,9 +37,9 @@ Model ("Lurker")
 	// Cycle
 			ani			("s_FistRunL"					1	"s_FistRunL"	0.0	0.1	M.	"Lur_Run_A01.asc"		F	10	29)
 			{
+				*eventSFX	(11	"LUR_AMBIENT_SHORT"	EMPTY_SLOT	)
 				*eventSFXGrnd	(17	"Run")
 				*eventSFXGrnd	(27	"Run")
-				*eventSFX	(11	"LUR_AMBIENT_SHORT"	EMPTY_SLOT	)
 			}
 
 	// End Running
@@ -63,8 +63,8 @@ Model ("Lurker")
 			ani			("s_FistWalkL"					1	"s_FistWalkL"	0.0	0.0	M.	"Lur_Walk_Jue00.asc"		F	20	59)
 			{
 				*eventSFXGrnd	(20	"Run")
-				*eventSFXGrnd	(40	"Run")
 				*eventSFX	(21	"LUR_AMBIENT_SHORT"	EMPTY_SLOT	)
+				*eventSFXGrnd	(40	"Run")
 			}
 
 	// End Walking
@@ -317,8 +317,8 @@ Model ("Lurker")
 			ani			("c_FistAt1_3"			1	""					0.0	0.0	.	"Lur_Attack_M01.asc"		F	79	108)
 			aniComb		("t_FistAttackC"		1	""					0.0	0.0	M.	"c_FistAt1_"	3)
 			{
-				*eventTag	(0	"DEF_OPT_FRAME"		"17")
-				*eventTag	(0	"DEF_HIT_LIMB"		"BIP01 L HAND")
+				*eventTag	(15	"DEF_OPT_FRAME"		"17")
+				*eventTag	(15	"DEF_HIT_LIMB"		"BIP01 L HAND")
 			}
 
 			ani			("s_FistAttack"			1	"s_FistAttack"		0.0	0.0	M.	"Lur_Attack_M01.asc"		F	0	20)			
@@ -332,15 +332,15 @@ Model ("Lurker")
 			}
 			ani			("t_FistAtWater"		1	""					0.1 0.2 M.	"Lur_SwimAt_M01.asc"		F	40	55)
 			{
-				*eventTag	(0	"DEF_OPT_FRAME"		"17")
-				*eventTag	(0	"DEF_HIT_LIMB"		"BIP01 L PONYTAIL1")
+				*eventTag	(40	"DEF_OPT_FRAME"		"17")
+				*eventTag	(40	"DEF_HIT_LIMB"		"BIP01 L PONYTAIL1")
 			}
 
 	// w�hrend des Laufens zuschlagen
 			ani			("t_FistAttackMove"		2	""					0.2	0.2	M.	"Lur_AttackMove_M01.ASC"	F	1	15)	
 			{
-				*eventTag	(0 "DEF_HIT_LIMB"	"BIP01 L HAND")
-				*eventTag	(0 "DEF_OPT_FRAME"	"5")
+				*eventTag	(1 "DEF_HIT_LIMB"	"BIP01 L HAND")
+				*eventTag	(1 "DEF_OPT_FRAME"	"5")
 				*eventSFX	(1	"LUR_ATTACK"	EMPTY_SLOT	)
 			}
 

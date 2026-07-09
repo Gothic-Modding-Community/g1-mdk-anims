@@ -160,19 +160,19 @@ Model ("Bloodfly")
 /////////////////
 			ani			("s_FistAttack"					1	"s_FistAttack"	0.1	0.1	M.	"Blo_Attack_M01.asc"		F	1	29)
 			{
-				*eventTag		(0		"DEF_HIT_LIMB"		"BIP01 HOLD STING"			)
-				*eventTag		(0		"DEF_OPT_FRAME"		"12"						)
-				*eventTag		(0		"DEF_HIT_END"		"29"						)
-				*eventTag		(0		"DEF_WINDOW"		"19	29"						)
-//				*eventTag		(0		"DEF_DIR"			"O"							)
+				*eventTag		(1		"DEF_HIT_LIMB"		"BIP01 HOLD STING"			)
+				*eventTag		(1		"DEF_OPT_FRAME"		"12"						)
+				*eventTag		(1		"DEF_HIT_END"		"29"						)
+				*eventTag		(1		"DEF_WINDOW"		"19	29"						)
+//				*eventTag		(1		"DEF_DIR"			"O"							)
 				*eventSFX   	(2     	"BLO_ATTACK"      	EMPTY_SLOT     				)
 			}
 	
 	// während des Laufens zuschlagen
 			ani			("t_FistAttackMove"				2	""				0.2	0.2	M.	"Blo_AttackMove_M01.ASC"	F	1	29)	
 			{
-				*eventTag		(0 		"DEF_HIT_LIMB"		"BIP01 HOLD STING"			)
-				*eventTag		(0 		"DEF_OPT_FRAME"		"12"						)
+				*eventTag		(1 		"DEF_HIT_LIMB"		"BIP01 HOLD STING"			)
+				*eventTag		(1 		"DEF_OPT_FRAME"		"12"						)
 				*eventSFX		(2		"BLO_ATTACK"		EMPTY_SLOT					)
 			}
 			

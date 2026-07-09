@@ -138,11 +138,11 @@ Model ("HuS")
 //	Attacks
 			ani			("s_2hAttack"				1	"s_2hAttack"	0.0 0.2 M.	"Hum_2hAttackComboT2_M03.asc"	F	1	116)
 			{
-				*eventTag		(0 "DEF_HIT_LIMB"	"ZS_RIGHTHAND")
-				*eventTag		(0 "DEF_OPT_FRAME"	"6 46 86")
-				*eventTag		(0 "DEF_HIT_END"	"39 79 115")
-				*eventTag		(0 "DEF_WINDOW"		"16 41 56 81 96 115")
-//				*eventTag		(0 "DEF_DIR"		"ORL")
+				*eventTag		(1 "DEF_HIT_LIMB"	"ZS_RIGHTHAND")
+				*eventTag		(1 "DEF_OPT_FRAME"	"6 46 86")
+				*eventTag		(1 "DEF_HIT_END"	"39 79 115")
+				*eventTag		(1 "DEF_WINDOW"		"16 41 56 81 96 115")
+//				*eventTag		(1 "DEF_DIR"		"ORL")
 				
 				*eventSFX		(6	"Whoosh"	EMPTY_SLOT	)
 				*eventSFX		(86	"BACK"	EMPTY_SLOT	)
@@ -151,19 +151,19 @@ Model ("HuS")
 	// Drehschläge L/R				
 			ani			("t_2hAttackL"				1	""				0.0	0.2	M.	"Hum_2hAttackT2_M03.asc"		F	1	30)
 			{
-				*eventTag		(0 "DEF_HIT_LIMB"	"ZS_RIGHTHAND")
-				*eventTag		(0 "DEF_OPT_FRAME"	"5")
-				*eventTag		(0 "DEF_HIT_END"	"29")
-				*eventTag		(0 "DEF_WINDOW"		"14 29")
+				*eventTag		(1 "DEF_HIT_LIMB"	"ZS_RIGHTHAND")
+				*eventTag		(1 "DEF_OPT_FRAME"	"5")
+				*eventTag		(1 "DEF_HIT_END"	"29")
+				*eventTag		(1 "DEF_WINDOW"		"14 29")
 
 				*eventSFX		(5	"Whoosh"	EMPTY_SLOT	)
 			}
 			ani			("t_2hAttackR"				1	""				0.0	0.2	M.	"Hum_2hAttackT2_M03.asc"		F	31	60)
 			{
-				*eventTag		(0 "DEF_HIT_LIMB"	"ZS_RIGHTHAND")
-				*eventTag		(0 "DEF_OPT_FRAME"	"5")
-				*eventTag		(0 "DEF_HIT_END"	"29")
-				*eventTag		(0 "DEF_WINDOW"		"14 29")
+				*eventTag		(31 "DEF_HIT_LIMB"	"ZS_RIGHTHAND")
+				*eventTag		(31 "DEF_OPT_FRAME"	"35")
+				*eventTag		(31 "DEF_HIT_END"	"59")
+				*eventTag		(31 "DEF_WINDOW"		"34 59")
 
 				*eventSFX	(31	"Whoosh"	EMPTY_SLOT	)
 			}
@@ -172,7 +172,7 @@ Model ("HuS")
 	// Parade
 			ani			("t_2hParade_O"				1	""				0.0	0.0	M.	"Hum_2hParadeT2.asc"	F	1	29)
 			{
-				*eventTag		(0 "DEF_WINDOW"		"1 27")
+				*eventTag		(1 "DEF_WINDOW"		"1 27")
 				*eventSFX		(2	"D_PARADE"	EMPTY_SLOT	)
 			}
 
@@ -183,7 +183,7 @@ Model ("HuS")
 
 			ani			("t_2hParadeJumpB"			1	""				0.0	0.0	M.	"Hum_2hParadeT2.asc"	F	1	29)
 			{
-				*eventTag		(0 "DEF_WINDOW"		"1 27")
+				*eventTag		(1 "DEF_WINDOW"		"1 27")
 				*eventSFX		(2	"D_PARADE"	EMPTY_SLOT	)
 			}
 

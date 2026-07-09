@@ -160,8 +160,8 @@ Model ("Snapper")
 			}
 			ani			("t_Stumble"				1	""					0.1 0.1	M.	"Snapper_Stumble_KW01.asc"	F	0	15)
 			{
-				*eventSFX	(5	"SNA_HURT"	EMPTY_SLOT	)
 				*eventSFXGrnd	(4	"Run"	)
+				*eventSFX	(5	"SNA_HURT"	EMPTY_SLOT	)
 				*eventSFXGrnd	(5	"Run"	)
 				*eventSFXGrnd	(10	"Run"	)
 				*eventSFXGrnd	(14	"Run"	)
@@ -309,11 +309,11 @@ Model ("Snapper")
 /////////////////////
 			ani			("s_FistAttack"			1	"s_FistAttack"	0.0	0.0	M.	"Snapper_FistAttack_A01.asc"	F	1	24)
 			{
-				*eventTag		(0 "DEF_HIT_LIMB"	"BIP01 HEAD")
-				*eventTag		(0 "DEF_OPT_FRAME"	"8")
-				*eventTag		(0 "DEF_HIT_END"	"24")
-				*eventTag		(0 "DEF_WINDOW"		"8 24")
-//				*eventTag		(0 "DEF_DIR"		"O")
+				*eventTag		(1 "DEF_HIT_LIMB"	"BIP01 HEAD")
+				*eventTag		(1 "DEF_OPT_FRAME"	"8")
+				*eventTag		(1 "DEF_HIT_END"	"24")
+				*eventTag		(1 "DEF_WINDOW"		"8 24")
+//				*eventTag		(1 "DEF_DIR"		"O")
 				*eventSFX	(1	"SNA_ATTACK"	EMPTY_SLOT	)
 			}
 

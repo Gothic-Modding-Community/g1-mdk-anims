@@ -429,7 +429,7 @@ Model ("Gobbo")
 	// SWIM <-> DIVE
 			ani			("t_Swim_2_Dive"			1	"s_Dive"		0.1	0.1	MF	"Gob_Swim_M02.asc"		F	112	127)
 			{
-				*eventSFX	(0	"Swim2Dive")
+				*eventSFX	(112	"Swim2Dive")
 			}
 			aniAlias	("t_SwimF_2_Dive"			1	"s_Dive"		0.1	0.1	MF	"t_Swim_2_Dive"			F)
 			aniBlend	("t_DiveF_2_Swim"				"s_Swim"		0.1	0.1)
@@ -505,8 +505,8 @@ Model ("Gobbo")
 	// Angriff aus der Bewegung heraus
 			ani			("t_FistAttackMove"		2	""					0.1	0.1	M.	"Gob_1hAttackMove_M01.asc"		F	2	15)
 			{
-				*eventTag	(0	"DEF_HIT_LIMB"		"ZS_RIGHTHAND")
-				*eventTag	(0	"DEF_OPT_FRAME"		"8")
+				*eventTag	(2	"DEF_HIT_LIMB"		"ZS_RIGHTHAND")
+				*eventTag	(2	"DEF_OPT_FRAME"		"8")
 				*eventSFX	(10	"GOB_ATTACK"	EMPTY_SLOT	)
 			}
 

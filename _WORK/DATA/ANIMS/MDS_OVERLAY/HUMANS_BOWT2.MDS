@@ -63,7 +63,7 @@ Model ("HuS")
 				*eventMMStartAni (13	"S_RELAX"	"ZS_LEFTHAND")
 				*eventSFX		(20	"BowReload")
 		        *eventTag		(20	"DEF_PLACE_MUNITION" "ZS_RIGHTHAND")
-				*eventMMStartAni (40	"S_READY"	"ZS_LEFTHAND")
+				*eventMMStartAni (35	"S_READY"	"ZS_LEFTHAND")
 			}
 
 			ani			("t_BowAim_2_BowRun"		1	""				0.0 0.0 M.	"Hum_BowAim.asc"			F	1	11)

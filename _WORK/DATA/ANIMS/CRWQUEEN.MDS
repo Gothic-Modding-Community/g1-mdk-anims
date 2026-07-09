@@ -58,11 +58,11 @@ Model ("CrwQueen")
 	// Attack
 		ani			("s_FistAttack"					1	"s_FistAttack"	0.0	0.0	M.	"CrQ_Attack_M01.asc"	F	1	24)
 		{
-			*eventTag	(0	"DEF_HIT_LIMB"	"BIP01 L HAND")
-			*eventTag	(0	"DEF_OPT_FRAME"	"13 18")
-			*eventTag	(0	"DEF_HIT_END"	"24")
-			*eventTag	(0	"DEF_WINDOW"	"18	24")
-//			*eventTag	(0	"DEF_DIR"		"OO")
+			*eventTag	(1	"DEF_HIT_LIMB"	"BIP01 L HAND")
+			*eventTag	(1	"DEF_OPT_FRAME"	"13 18")
+			*eventTag	(1	"DEF_HIT_END"	"24")
+			*eventTag	(1	"DEF_WINDOW"	"18	24")
+//			*eventTag	(1	"DEF_DIR"		"O")
 			*eventSFX	(2	"QUE_ATTACK"	EMPTY_SLOT	)
 		}
 	}

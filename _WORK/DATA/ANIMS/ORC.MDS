@@ -36,8 +36,8 @@ Model ("Orc")
 			ani			("t_Run_2_RunL"			1	"s_RunL"		0.0	0.0	M.	"Orc_RunLoop+JumpBack_jue02.asc"	F	0	11	)
 			ani			("s_RunL"				1	"s_RunL"		0.0	0.1	M.	"Orc_RunLoop+JumpBack_jue02.asc"	F	12	31	)
 			{
-				*eventSFX	(13	"ORC_AMBIENT_SHORT"	EMPTY_SLOT	)
 				*eventSFXGrnd	(12	"Run")
+				*eventSFX	(13	"ORC_AMBIENT_SHORT"	EMPTY_SLOT	)
 				*eventSFXGrnd	(21	"Run")
 			}
 
@@ -420,7 +420,7 @@ Model ("Orc")
 // Kraulen
 			ani			("t_Swim_2_SwimF"		1	"s_SwimF"		0.1	0.0	M.	"Orc_Swim.asc"		F	1	19	)
 			{
-				*eventSFX	(0  "SwimWaves")
+				*eventSFX	(1  "SwimWaves")
 			}
 
 			ani			("s_SwimF"				1	"s_SwimF"		0.0	0.2	M.	"Orc_Swim.asc"		F	20	49	)
@@ -522,8 +522,8 @@ Model ("Orc")
 
 			ani			("t_Dead"				1	"s_Dead"		0.1 0.0 M.	"Orc_Dead_jue02.asc"		F	 1	46)
 			{
-				*eventSFX	(25	"M_FALL_HUGE"	EMPTY_SLOT	)
 				*eventSFX	(2	"ORC_DIE"	EMPTY_SLOT	)
+				*eventSFX	(25	"M_FALL_HUGE"	EMPTY_SLOT	)
 			}
 			ani			("s_Dead"				1	"s_Dead"		0.0 0.0 M.	"Orc_Dead_jue02.asc"		F	47	47)
 
@@ -646,8 +646,8 @@ Model ("Orc")
 			ani			("s_CBow"				1	"s_CBow"		0.0	0.0	M.	"Orc_CBow_jue02.asc"				F	5	5)
 			ani			("t_CBow_2_CBowRun"		1	"s_CBowRun"		0.0	0.1	M.	"Orc_CBow_jue02.asc"				F	6	40)
 			{
-				*eventTag		(11 "DEF_FIGHTMODE"	"CBOW")
 				*eventMMStartAni (10	"S_SHOOT"	"ZS_RIGHTHAND")
+				*eventTag		(11 "DEF_FIGHTMODE"	"CBOW")
 				*eventSFX		(11	"Drawsound_Bow")
 		        *eventTag		(24	"DEF_PLACE_MUNITION"	"ZS_LEFTHAND")
 			}
@@ -662,16 +662,16 @@ Model ("Orc")
 
 			ani			("t_Move_2_CBowMove"	2	""				0.2	0.2	M.	"Orc_CBow_Run_A01.asc"	F	1	20)
 			{
-				*eventTag		(7 "DEF_FIGHTMODE"	"CBOW")
 				*eventMMStartAni (6	"S_SHOOT"	"ZS_RIGHTHAND")
-				*eventSFX		(7	"Drawsound_Bow")
 		        *eventTag		(6	"DEF_PLACE_MUNITION"	"ZS_LEFTHAND")
+				*eventTag		(7 "DEF_FIGHTMODE"	"CBOW")
+				*eventSFX		(7	"Drawsound_Bow")
 			}
 			ani			("t_CBowMove_2_Move"	2	""				0.2	0.2	M.	"Orc_CBow_Run_A01.asc"	R	1	20)
 			{
+		        *eventTag		(6	"DEF_REMOVE_MUNITION")
 				*eventTag		(7 "DEF_FIGHTMODE"	"")
 				*eventSFX		(7	"Drawsound_Bow")
-		        *eventTag		(6	"DEF_REMOVE_MUNITION")
 			}
 
 
@@ -813,8 +813,8 @@ Model ("Orc")
 
 			ani			("t_FistAttackMove"			2	""				0.1	0.1	M.	"Orc_FistRunAttack_A01.asc"		F	1	25)
 			{
-				*eventTag	(0 "DEF_HIT_LIMB"	"BIP01 R HAND")
-				*eventTag	(0 "DEF_OPT_FRAME"	"15")
+				*eventTag	(1 "DEF_HIT_LIMB"	"BIP01 R HAND")
+				*eventTag	(1 "DEF_OPT_FRAME"	"15")
 				*eventSFX	(1	"ORC_ATTACK"	EMPTY_SLOT	)
 			}
 
@@ -947,8 +947,8 @@ Model ("Orc")
 
 			ani			("t_2hAttackMove"				2	""			0.2	0.2	M.	"Orc_1hRunAttackT2_A01.asc"		F	1	19)
 			{
-				*eventTag	(0 "DEF_HIT_LIMB"	"ZS_RIGHTHAND")
-				*eventTag	(0 "DEF_OPT_FRAME"	"13")
+				*eventTag	(1 "DEF_HIT_LIMB"	"ZS_RIGHTHAND")
+				*eventTag	(1 "DEF_OPT_FRAME"	"13")
 				*eventSFX	(2	"ORC_ATTACK"	EMPTY_SLOT	)
 				*eventSFX	(8	"Whoosh"	EMPTY_SLOT	)
 			}
@@ -981,10 +981,10 @@ Model ("Orc")
 
 			ani			("t_2hAttackR"					1	"s_2hRun"	0.1	0.1	M.	"Orc_2hAttackLR_M01.asc"		F	24	48)
 			{
-				*eventTag		(0 "DEF_HIT_LIMB"	"ZS_RIGHTHAND")
-				*eventTag		(0 "DEF_OPT_FRAME"	"3")
-				*eventTag		(0 "DEF_HIT_END"	"24")
-				*eventTag		(0 "DEF_WINDOW"		"12 24")
+				*eventTag		(24 "DEF_HIT_LIMB"	"ZS_RIGHTHAND")
+				*eventTag		(24 "DEF_OPT_FRAME"	"3")
+				*eventTag		(24 "DEF_HIT_END"	"24")
+				*eventTag		(24 "DEF_WINDOW"		"12 24")
 
 				*eventSFX	(25	"ORC_ATTACK"	EMPTY_SLOT	)
 				*eventSFX		(28	"Whoosh"	EMPTY_SLOT	)
@@ -1048,9 +1048,9 @@ Model ("Orc")
 			}
 			ani			("t_CBowReload"				1	"s_CBowAim"		0.0 0.0 M.	"Orc_CBow_jue02.asc"		F	54	74)
 			{
+				*eventMMStartAni	(54	"S_RELAX"	"ZS_RIGHTHAND")
 				*eventSFX		(72	"BowReload")
 		        *eventTag		(72 "DEF_PLACE_MUNITION" "ZS_LEFTHAND")
-				*eventMMStartAni	(54	"S_RELAX"	"ZS_RIGHTHAND")
 				*eventMMStartAni	(72	"S_READY"	"ZS_RIGHTHAND")
 			}
 

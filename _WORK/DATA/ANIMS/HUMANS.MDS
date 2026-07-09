@@ -465,7 +465,7 @@ Model ("HuS")
 
 		ani			("t_Swim_2_Hang"			1	"s_Hang"		0.3	0.0	M.	"Hum_Swim_2_Hang_A02.asc"	F	1	17)
 			{
-				*eventSFX	(0  "Swim2Hang")
+				*eventSFX	(1  "Swim2Hang")
 			}
 // ---------------------------------------------------------------------------------------------------------------
 // DIVE
@@ -521,8 +521,8 @@ Model ("HuS")
 			ani			("t_Stumble"			1	""				0.1 0.1 M.	"Hum_Stumble_M01.asc"	F	1	9)
 			{
 				*eventMMStartAni (1	"T_HURT")
-				*eventMMStartAni (7	"S_NEUTRAL")
 				*eventSFXGrnd	(3	"Run")
+				*eventMMStartAni (7	"S_NEUTRAL")
 				*eventSFXGrnd	(7	"Run")
 //				*eventSFX	(1	"D_OUCH"	EMPTY_SLOT	)
 //				*eventSFX	(7	"D_BREATH"	EMPTY_SLOT	)
@@ -531,8 +531,8 @@ Model ("HuS")
 			ani			("t_StumbleB"			1	""				0.1 0.1 M.	"Hum_StumbleB_M01.asc"	F	1	9)
 			{
 				*eventMMStartAni (1	"T_HURT")
-				*eventMMStartAni (7	"S_NEUTRAL")
 				*eventSFXGrnd	(3	"Run")
+				*eventMMStartAni (7	"S_NEUTRAL")
 				*eventSFXGrnd	(7	"Run")
 //				*eventSFX	(1	"D_OUCH"	EMPTY_SLOT	)
 //				*eventSFX	(7	"D_BREATH"	EMPTY_SLOT	)
@@ -880,33 +880,33 @@ Model ("HuS")
 			ani			("s_CBow"				1	"s_CBow"		0.0 0.0 M.	"Hum_CBowDraw.asc"		F	5	5)
 			ani			("t_CBow_2_CBowRun"		1	"s_CBowRun"		0.0 0.2 M.	"Hum_CBowDraw.asc"		F  	6	39)
 			{
-				*eventTag		(7 "DEF_FIGHTMODE"	"CBOW")
 				*eventMMStartAni (6	"S_SHOOT"	"ZS_RIGHTHAND")
-				*eventSFX		(7	"Drawsound_Bow")
 		        *eventTag		(6	"DEF_PLACE_MUNITION"	"ZS_LEFTHAND")
+				*eventTag		(7 "DEF_FIGHTMODE"	"CBOW")
+				*eventSFX		(7	"Drawsound_Bow")
 			}
 
 			ani			("t_CBowRun_2_CBow"		1	"s_CBow"		0.0 0.0 M.	"Hum_CBowDraw.asc"		R  	6	39)
 			{
+		        *eventTag		(6	"DEF_REMOVE_MUNITION")
 				*eventTag		(7 "DEF_FIGHTMODE"	"")
 				*eventSFX		(7	"Drawsound_Bow")
-		        *eventTag		(6	"DEF_REMOVE_MUNITION")
 			}
 			aniAlias	("t_CBow_2_Run"			1	""				0.0 0.2 M.	"t_Run_2_CBow"			R)
 
 		// Armbrust beim Rennen ziehen
 			ani			("t_Move_2_CBowMove"	2	""				0.2	0.2	M.	"Hum_CBowDrawMove.asc"	F	1	39)
 			{
-				*eventTag		(7 "DEF_FIGHTMODE"	"CBOW")
 				*eventMMStartAni (6	"S_SHOOT"	"ZS_RIGHTHAND")
-				*eventSFX		(7	"Drawsound_Bow")
 		        *eventTag		(6	"DEF_PLACE_MUNITION"	"ZS_LEFTHAND")
+				*eventTag		(7 "DEF_FIGHTMODE"	"CBOW")
+				*eventSFX		(7	"Drawsound_Bow")
 			}
 			ani			("t_CBowMove_2_Move"	2	""				0.2	0.2	M.	"Hum_CBowDrawMove.asc"	R	1	39)
 			{
+		        *eventTag		(6	"DEF_REMOVE_MUNITION")
 				*eventTag		(7 "DEF_FIGHTMODE"	"")
 				*eventSFX		(7	"Drawsound_Bow")
-		        *eventTag		(6	"DEF_REMOVE_MUNITION")
 			}
 
 
@@ -1072,11 +1072,11 @@ Model ("HuS")
 		// Attack-Combo
 			ani			("s_FistAttack"				1	"s_FistAttack"	0.0	0.2	M.	"Hum_FistAttack_A01.asc"		F	1	29)
 			{
-				*eventTag	(0	 "DEF_HIT_LIMB"		"BIP01 R HAND")
-				*eventTag	(0 	 "DEF_OPT_FRAME"	"9 24")
-				*eventTag	(0 	 "DEF_HIT_END"		"15	29")
-				*eventTag	(0 	 "DEF_WINDOW"		"9 15 24 29")
-//				*eventTag	(0 	 "DEF_DIR" 			"OU")
+				*eventTag	(1	 "DEF_HIT_LIMB"		"BIP01 R HAND")
+				*eventTag	(1 	 "DEF_OPT_FRAME"	"9 24")
+				*eventTag	(1 	 "DEF_HIT_END"		"15	29")
+				*eventTag	(1 	 "DEF_WINDOW"		"9 15 24 29")
+//				*eventTag	(1 	 "DEF_DIR" 			"OU")
 //				*eventSFX	(5	"D_TAKETHIS"	EMPTY_SLOT	)
 				*eventSFX	(8	"WHOOSH"	EMPTY_SLOT	)
 				*eventSFX	(19	"BACK"	EMPTY_SLOT	)
@@ -1085,8 +1085,8 @@ Model ("HuS")
 	// w�hrend des Laufens zuschlagen
 			ani			("t_FistAttackMove"			2	""			0.2	0.2	M.	"Hum_FistAttackMove.asc"	F	1	29)
 			{
-				*eventTag	(0 "DEF_HIT_LIMB"	"BIP01 R FOOT")
-				*eventTag	(0 "DEF_OPT_FRAME"	"19")
+				*eventTag	(1 "DEF_HIT_LIMB"	"BIP01 R FOOT")
+				*eventTag	(1 "DEF_OPT_FRAME"	"19")
 				*eventSFX	(8	"WHOOSH"	EMPTY_SLOT	)
 			}
 
@@ -1532,11 +1532,11 @@ Model ("HuS")
 ///////////////////////
 			ani			("s_1hAttack"				1	"s_1hAttack"	0.0	0.2	M.	"Hum_1hAttackComboT0_M01.asc"		F	1	20)
 			{
-				*eventTag		(0 "DEF_HIT_LIMB"	"ZS_RIGHTHAND")
-				*eventTag		(0 "DEF_OPT_FRAME"	"5")
-				*eventTag		(0 "DEF_HIT_END"	"37")
-				*eventTag		(0 "DEF_WINDOW"		"18 19")
-//				*eventTag		(0 "DEF_DIR"		"L")
+				*eventTag		(1 "DEF_HIT_LIMB"	"ZS_RIGHTHAND")
+				*eventTag		(1 "DEF_OPT_FRAME"	"5")
+				*eventTag		(1 "DEF_HIT_END"	"37")
+				*eventTag		(1 "DEF_WINDOW"		"18 19")
+//				*eventTag		(1 "DEF_DIR"		"L")
 				*eventSFX	(5	"WHOOSH"	EMPTY_SLOT	)
 				*eventSFX	(18	"BACK"	EMPTY_SLOT	)
 			}
@@ -1544,7 +1544,7 @@ Model ("HuS")
 		// Parade
 			ani			("t_1hParade_O"				1	""		0.0	0.0	M.	"Hum_1hParadeT0_M01.asc"	F	1	29)
 			{
-				*eventTag		(0 "DEF_WINDOW"		"1 27")
+				*eventTag		(1 "DEF_WINDOW"		"1 27")
 //				*eventSFX	(2	"D_PARADE"	EMPTY_SLOT	)
 			}
 
@@ -1569,18 +1569,18 @@ Model ("HuS")
 	// Drehschl�ge
 			ani			("t_1hAttackL"				1	""		0.0	0.2	M.	"Hum_1hAttackT0_M01.asc"		F	1	30)
 			{
-				*eventTag		(0 "DEF_HIT_LIMB"	"ZS_RIGHTHAND")
-				*eventTag		(0 "DEF_OPT_FRAME"	"5")
-				*eventTag		(0 "DEF_HIT_END"	"29")
-				*eventTag		(0 "DEF_WINDOW"		"15 29")
+				*eventTag		(1 "DEF_HIT_LIMB"	"ZS_RIGHTHAND")
+				*eventTag		(1 "DEF_OPT_FRAME"	"5")
+				*eventTag		(1 "DEF_HIT_END"	"29")
+				*eventTag		(1 "DEF_WINDOW"		"15 29")
 				*eventSFX	(5	"Whoosh"	EMPTY_SLOT	)
 			}
 			ani			("t_1hAttackR"				1	""		0.0 0.2	M.	"Hum_1hAttackT0_M01.asc"		F	31	60)
 			{
-				*eventTag		(0 "DEF_HIT_LIMB"	"ZS_RIGHTHAND")
-				*eventTag		(0 "DEF_OPT_FRAME"	"5")
-				*eventTag		(0 "DEF_HIT_END"	"29")
-				*eventTag		(0 "DEF_WINDOW"		"15 29")
+				*eventTag		(31 "DEF_HIT_LIMB"	"ZS_RIGHTHAND")
+				*eventTag		(31 "DEF_OPT_FRAME"	"35")
+				*eventTag		(31 "DEF_HIT_END"	"59")
+				*eventTag		(31 "DEF_WINDOW"		"45 59")
 
 				*eventSFX	(33	"Whoosh"	EMPTY_SLOT	)
 			}
@@ -1588,8 +1588,8 @@ Model ("HuS")
 	// w�hrend des Laufens zuschlagen
 			ani			("t_1hAttackMove"			2	""		0.1	0.2	M.	"Hum_1hS_MoveAttack_M01.asc"	F	1	29)
 			{
-				*eventTag	(0 "DEF_HIT_LIMB"	"ZS_RIGHTHAND")
-				*eventTag	(0 "DEF_OPT_FRAME"	"16")
+				*eventTag	(1 "DEF_HIT_LIMB"	"ZS_RIGHTHAND")
+				*eventTag	(1 "DEF_OPT_FRAME"	"16")
 				*eventSFX	(12	"Whoosh"	EMPTY_SLOT	)
 			}
 
@@ -1760,30 +1760,30 @@ Model ("HuS")
 //	Attacks
 			ani			("s_2hAttack"				1	"s_2hAttack"	0.0 0.2 M.	"Hum_2hAttackComboT0_M01.asc"	F	1	41)
 			{
-				*eventTag		(0 "DEF_HIT_LIMB"	"ZS_RIGHTHAND")
-				*eventTag		(0 "DEF_OPT_FRAME"	"8")
-				*eventTag		(0 "DEF_HIT_END"	"21")
-				*eventTag		(0 "DEF_WINDOW"		"21 40")
-//				*eventTag		(0 "DEF_DIR"		"O")
+				*eventTag		(1 "DEF_HIT_LIMB"	"ZS_RIGHTHAND")
+				*eventTag		(1 "DEF_OPT_FRAME"	"8")
+				*eventTag		(1 "DEF_HIT_END"	"21")
+				*eventTag		(1 "DEF_WINDOW"		"21 40")
+//				*eventTag		(1 "DEF_DIR"		"O")
 				*eventSFX		(8	"Whoosh"	EMPTY_SLOT	)
 			}
 
 	// Drehschl�ge
 			ani			("t_2hAttackL"				1	""				0.0	0.2 M.	"Hum_2hAttackT0_M01.asc"		F	1	36)
 			{
-				*eventTag		(0 "DEF_HIT_LIMB"	"ZS_RIGHTHAND")
-				*eventTag		(0 "DEF_OPT_FRAME"	"6")
-				*eventTag		(0 "DEF_HIT_END"	"35")
-				*eventTag		(0 "DEF_WINDOW"		"18 35")
+				*eventTag		(1 "DEF_HIT_LIMB"	"ZS_RIGHTHAND")
+				*eventTag		(1 "DEF_OPT_FRAME"	"6")
+				*eventTag		(1 "DEF_HIT_END"	"35")
+				*eventTag		(1 "DEF_WINDOW"		"18 35")
 
 				*eventSFX		(6	"Whoosh"	EMPTY_SLOT	)
 			}
 			ani			("t_2hAttackR"				1	""				0.0 0.2 M.	"Hum_2hAttackT0_M01.asc"		F	37	72)
 			{
-				*eventTag		(0 "DEF_HIT_LIMB"	"ZS_RIGHTHAND")
-				*eventTag		(0 "DEF_OPT_FRAME"	"6")
-				*eventTag		(0 "DEF_HIT_END"	"29")
-				*eventTag		(0 "DEF_WINDOW"		"18 35")
+				*eventTag		(37 "DEF_HIT_LIMB"	"ZS_RIGHTHAND")
+				*eventTag		(37 "DEF_OPT_FRAME"	"42")
+				*eventTag		(37 "DEF_HIT_END"	"66")
+				*eventTag		(37 "DEF_WINDOW"		"55 71")
 
 				*eventSFX		(42	"Whoosh"	EMPTY_SLOT	)
 			}
@@ -1802,7 +1802,7 @@ Model ("HuS")
 	// Parade
 			ani			("t_2hParade_O"				1	""		0.0	0.0	M.	"Hum_2hParadeT0_M01.asc"	F	1	29)
 			{
-				*eventTag		(0 "DEF_WINDOW"		"1 27")
+				*eventTag		(1 "DEF_WINDOW"		"1 27")
 			}
 
 //			ani			("t_2hParade_U"				1	""		0.0	0.0	M.	"Hum_2hParadeT0_M01.asc"	F	1	29)
@@ -1811,7 +1811,7 @@ Model ("HuS")
 
 			ani			("t_2hParadeJumpB"			1	""		0.0	0.0	M.	"Hum_2hParadeT0_M01.asc"	F	1	29)
 			{
-				*eventTag		(0 "DEF_WINDOW"		"1 27")
+				*eventTag		(1 "DEF_WINDOW"		"1 27")
 			}
 
 //////////////////////////
@@ -2138,9 +2138,9 @@ Model ("HuS")
 			}
 			ani			("t_CBowReload"				1	"s_CBowAim"		0.0 0.0 M.	"Hum_CBowAim.asc"		F	7	39)
 			{
+				*eventMMStartAni	(7	"S_RELAX"	"ZS_RIGHTHAND")
 				*eventSFX		(14	"BowReload")
 		        *eventTag		(14 "DEF_PLACE_MUNITION" "ZS_LEFTHAND")
-				*eventMMStartAni	(7	"S_RELAX"	"ZS_RIGHTHAND")
 				*eventMMStartAni	(31	"S_READY"	"ZS_RIGHTHAND")
 			}
 //			aniAlias	("t_CBowReload1"			1	"s_CBowAim"		0.1 0.1 M.	"t_CBowReload"			F)
@@ -2997,8 +2997,8 @@ Model ("HuS")
 		// reinklettern
 			ani			("t_BarrelO_S0_2_S1"		1	"s_BarrelO_S1"	0.0	0.0	M.	"Hum_BarrelHide_M01.asc"	F	5	34)
 			{
-				*eventTag	(7	"DEF_INV_TORCH")
 				*eventSFX	(5	"BACKPACK_HANDLE"	EMPTY_SLOT	)
+				*eventTag	(7	"DEF_INV_TORCH")
 				*eventSFX	(17	"RUN_WOOD"	EMPTY_SLOT	)
 				*eventSFX	(25	"SNEAK_WOOD"	EMPTY_SLOT	)
 			}
@@ -3101,7 +3101,7 @@ Model ("HuS")
 
 			ani			("c_Ore_S1_1"				1	""				0.0	0.0	.	"Hum_PickOre_M02.asc"		F	15	75)
 			ani			("c_Ore_S1_2"				1	""				0.0	0.0	.	"Hum_PickOre_M02.asc"		F	75	135)
-			ani			("c_Ore_S1_3"				1	""				0.0	0.0	.	"Hum_PickOre_M02.asc"		F	135	195
+			ani			("c_Ore_S1_3"				1	""				0.0	0.0	.	"Hum_PickOre_M02.asc"		F	135	195)
 			aniComb		("s_Ore_S1"					1	"s_Ore_S1"		0.0	0.0	M.	"c_Ore_S1_"					3)
 			{
 				*eventPFX	(25	1	"pickore"	"ZS_RIGHTHAND"	)
@@ -3145,8 +3145,8 @@ Model ("HuS")
 			ani			("s_Pan_S1"					1	"s_Pan_S1"		0.0	0.0	M.	"Hum_CookForMe_M01.asc"		F	35	84)
 			ani			("t_Pan_S1_2_S0"			1	"s_Pan_S0"		0.0	0.0	M.	"Hum_CookForMe_M01.asc"		R	26	34)
 			{
-				*eventTag	(33	"DEF_EXCHANGE_ITEM"	"ZS_LEFTHAND"	"ItFoMutton")
 				*eventTag	(26	"DEF_REMOVE_ITEM")
+				*eventTag	(33	"DEF_EXCHANGE_ITEM"	"ZS_LEFTHAND"	"ItFoMutton")
 			}
 
 
@@ -3294,8 +3294,8 @@ Model ("HuS")
 			ani			("s_BSFIRE_S1"				1	"s_BSFIRE_S1"		0.0	0.0	M.	"Hum_BSFire_M01.asc"		F	38	99)
 			ani			("t_BSFIRE_S1_2_S0"			1	"s_BSFIRE_S0"		0.0	0.0	M.	"Hum_BSFire_M01.asc"		R	4	37)
 			{
-				*eventTag	(37	"DEF_EXCHANGE_ITEM"	"ZS_LEFTHAND"	"ItMiSwordrawhot")
 				*eventTag	(4	"DEF_REMOVE_ITEM")
+				*eventTag	(37	"DEF_EXCHANGE_ITEM"	"ZS_LEFTHAND"	"ItMiSwordrawhot")
 			}
 
 	// Anvil - useWithItem = BS_SWORD_RAWHOT
@@ -3313,8 +3313,8 @@ Model ("HuS")
 			ani			("s_BSANVIL_S1"				1	"s_BSANVIL_S1"		0.0	0.0	M.	"Hum_BSAnvil_Jue00.asc"		F	10	47)
 			ani			("t_BSANVIL_S1_2_S0"		1	"s_BSANVIL_S0"		0.0	0.0	M.	"Hum_BSAnvil_Jue00.asc"		R	4	9)
 			{
-				*eventTag	(9	"DEF_EXCHANGE_ITEM"	"ZS_LEFTHAND"	"ItMiSwordbladehot")
 				*eventTag	(4	"DEF_REMOVE_ITEM")
+				*eventTag	(9	"DEF_EXCHANGE_ITEM"	"ZS_LEFTHAND"	"ItMiSwordbladehot")
 			}
 
 	// Water Cooling - useWithItem = BS_SWORD_BLADEHOT
@@ -3331,8 +3331,8 @@ Model ("HuS")
 			ani			("s_BSCOOL_S1"				1	"s_BSCOOL_S1"		0.0	0.0	M.	"Hum_BSCool_M01.asc"		F	10	50)
 			ani			("t_BSCOOL_S1_2_S0"			1	"s_BSCOOL_S0"		0.0	0.0	M.	"Hum_BSCool_M01.asc"		R	4	9)
 			{
-				*eventTag	(9	"DEF_EXCHANGE_ITEM"	"ZS_LEFTHAND"	"ItMiSwordblade")
 				*eventTag	(4	"DEF_REMOVE_ITEM")
+				*eventTag	(9	"DEF_EXCHANGE_ITEM"	"ZS_LEFTHAND"	"ItMiSwordblade")
 			}
 
 	// Sharpen - useWithItem = BS_SWORD_BLADE
@@ -3349,8 +3349,8 @@ Model ("HuS")
 			ani			("s_BSSHARP_S1"				1	"s_BSSHARP_S1"		0.0	0.0	M.	"Hum_BSSharp_M01.asc"		F	15	80)
 			ani			("t_BSSHARP_S1_2_S0"		1	"s_BSSHARP_S0"		0.0	0.0	M.	"Hum_BSSharp_M01.asc"		R	4	14)
 			{
-				*eventTag	(14	"DEF_EXCHANGE_ITEM"	"ZS_LEFTHAND"	"ItMw_1h_Sword_01")
 				*eventTag	(4	"DEF_REMOVE_ITEM")
+				*eventTag	(14	"DEF_EXCHANGE_ITEM"	"ZS_LEFTHAND"	"ItMw_1h_Sword_01")
 			}
 
 // ---------------------------------------------------------------------------------------------------------------

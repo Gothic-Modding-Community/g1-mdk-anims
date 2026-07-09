@@ -177,10 +177,10 @@ Model ("Golem")
 
 			ani			("t_DeadB"					1	"s_DeadB"		0.4 0.0 M.	"Gol_Dead2_M02.asc"		F	1	74)
 			{
-				*eventPFX	(4	1	"GolemDust"	"BIP01 R HAND")
-
-
 				*eventSFX	(1	"GOL_Falldown"	EMPTY_SLOT	)
+
+
+				*eventPFX	(4	1	"GolemDust"	"BIP01 R HAND")
 				*eventPFX	(17	2	"GolemDust"	"BIP01 R HAND")
 
 				*eventPFX	(45	6	"GolemDust"	"BIP01 SPINE1")
@@ -200,11 +200,11 @@ Model ("Golem")
 
 			ani			("s_FistAttack"				1	"s_FistAttack"	0.0	0.0	M.	"golem_attackstep_KP01.asc"	F	1	49)
 			{
-				*eventTag	(0	"DEF_HIT_LIMB"	"BIP01 R HAND")
-				*eventTag	(0 	"DEF_OPT_FRAME"	"27")
-				*eventTag	(0 	"DEF_HIT_END"	"49")
-				*eventTag	(0	"DEF_WINDOW"	"27 49")
-//				*eventTag	(0	"DEF_DIR"		"O")
+				*eventTag	(1	"DEF_HIT_LIMB"	"BIP01 R HAND")
+				*eventTag	(1 	"DEF_OPT_FRAME"	"27")
+				*eventTag	(1 	"DEF_HIT_END"	"49")
+				*eventTag	(1	"DEF_WINDOW"	"27 49")
+//				*eventTag	(1	"DEF_DIR"		"O")
 				*eventSFX	(1	"IGO_Attack"	EMPTY_SLOT	)
 			}
 

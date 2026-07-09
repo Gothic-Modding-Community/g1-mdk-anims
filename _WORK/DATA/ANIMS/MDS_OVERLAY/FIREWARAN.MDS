@@ -23,15 +23,15 @@ Model ("Waran")
 //	Attacks  
 			ani			("s_FistAttack"			1	"s_FistAttack"	0.0 0.0 M.	"waran_attack_M01.asc"			F	1	29)
 			{
-				*eventTag	(0	"DEF_HIT_LIMB"		"BIP01 TONGUE04")
-				*eventTag	(0	"DEF_OPT_FRAME"		"15")
-				*eventTag	(0	"DEF_HIT_END"		"29")
-				*eventTag	(0	"DEF_WINDOW"		"15	29")
-//				*eventTag	(0	"DEF_DIR"			"O")
+				*eventTag	(1	"DEF_HIT_LIMB"		"BIP01 TONGUE04")
+				*eventTag	(1	"DEF_OPT_FRAME"		"15")
+				*eventTag	(1	"DEF_HIT_END"		"29")
+				*eventTag	(1	"DEF_WINDOW"		"15	29")
+//				*eventTag	(1	"DEF_DIR"			"O")
 				*eventSFXGrnd   ( 9     "Sneak"     )
+				*eventPFX       ( 10    1   "FLAMETHROWER"   "Bip01 tongue03"   ATTACH)
 				*eventSFX       ( 13     "FWA_ATTACK"      EMPTY_SLOT     )
 				*eventSFXGrnd   ( 14     "Sneak"     )
-				*eventPFX       ( 10    1   "FLAMETHROWER"   "Bip01 tongue03"   ATTACH)
 				*eventPFXStop	(23	1)
 			}
 

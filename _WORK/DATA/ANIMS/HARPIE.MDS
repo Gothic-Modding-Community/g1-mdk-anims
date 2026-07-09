@@ -22,8 +22,8 @@ Model ("Harpie")
 //	Fist-RUN
 			ani			("s_FistRun"					1	"s_FistRun"		0.1	0.0	M.	"Harpie_v5_Stand.asc"		F	0	29)
 			{
-				*eventSFX   ( 15     "DEM_WINGFLAP"           )
 				*eventSFX   ( 5      "HAR_AMBIENT"            )
+				*eventSFX   ( 15     "DEM_WINGFLAP"           )
 			}
 
 			aniBlend	("t_FistRun_2_FistRunL"				"s_FistRunL"	0.2	0.2)
@@ -193,19 +193,19 @@ Model ("Harpie")
 /////////////////
 			ani			("s_FistAttack"					1	"s_FistAttack"	0.1	0.2	M.	"Harpie_v5_attack.asc"		F	4	28)
 			{
-				*eventTag	(0	"DEF_HIT_LIMB"	"BIP01 R HAND")
-				*eventTag	(0	"DEF_OPT_FRAME"	"20")
-				*eventTag	(0	"DEF_HIT_END"	"25")
-				*eventTag	(0	"DEF_WINDOW"	"16	25")
-//				*eventTag	(0	"DEF_DIR"		"O")
+				*eventTag	(4	"DEF_HIT_LIMB"	"BIP01 R HAND")
+				*eventTag	(4	"DEF_OPT_FRAME"	"20")
+				*eventTag	(4	"DEF_HIT_END"	"25")
+				*eventTag	(4	"DEF_WINDOW"	"16	25")
+//				*eventTag	(4	"DEF_DIR"		"O")
 				*eventSFX	(5	"HAR_ATTACK"	EMPTY_SLOT	)
 				
 			}
 
 			ani			("t_FistAttackMove"				2	""				0.1	0.1	M.	"Harpie_v5_moveattack.asc"		F	4	25)
 			{
-				*eventTag	(0		"DEF_HIT_LIMB"	"BIP01 R HAND")
-				*eventTag	(0		"DEF_OPT_FRAME"	"20")
+				*eventTag	(4		"DEF_HIT_LIMB"	"BIP01 R HAND")
+				*eventTag	(4		"DEF_OPT_FRAME"	"20")
 			}
 
 //	Paraden

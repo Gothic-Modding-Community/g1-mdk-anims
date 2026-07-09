@@ -23,8 +23,8 @@ Model ("PAN_OC")
 		ani			("s_S1"				1	"s_S1"	0.0	0.0	M.	"PAN_OC_USE.asc"	F	35	84)
 		ani			("t_S1_2_S0"		1	"s_S0"	0.0	0.0	M.	"PAN_OC_USE.asc"	R	26	34)
 		{
-			*eventPFXStop	(34		1)
 			*eventPFXStop	(28		2)
+			*eventPFXStop	(34		1)
 		}
 	}
 }

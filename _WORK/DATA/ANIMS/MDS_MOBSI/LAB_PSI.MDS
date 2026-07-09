@@ -21,11 +21,10 @@ Model ("LAB_PSI")
 				
 				*eventSFX	(97	"PsiLab_Pourliquid"	EMPTY_SLOT)
 				
-				*eventSFX	(150	"PsiLab_Drawliquid2"	EMPTY_SLOT)
-				
 				/// PFX 1 : Start von Glühen am Rundkolben 
 				*eventPFX	(140	1	"PSILAB_GLOW"	"BIP01 Erle")
 				
+				*eventSFX	(150	"PsiLab_Drawliquid2"	EMPTY_SLOT)
 				*eventSFX	(160 "PsiLab_Boiling"		EMPTY_SLOT)
 				
 				/// PFX 2 : Start von Qualmen 

@@ -101,7 +101,6 @@ Model ("HuS")
 			{
 				*eventSFXGrnd	(14	"Run")
 				*eventSFXGrnd	(24	"Run")
-				*eventSFXGrnd	(14	"Run")
 				*eventSFXGrnd	(40	"Run")
 			}
 

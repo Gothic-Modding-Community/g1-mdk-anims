@@ -400,18 +400,18 @@ Model ("Scavenger")
 //////////////////////////
 			ani			("s_FistAttack"				1	"s_FistAttack"	0.0	0.0	M.	"Sca_Attack_M01.asc"	F	1	19)
 			{
-				*eventTag		(0 "DEF_HIT_LIMB"	"Bip01 PONYTAIL1")
-				*eventTag		(0 "DEF_OPT_FRAME"	"12")
-				*eventTag		(0 "DEF_HIT_END"	"19")
-				*eventTag		(0 "DEF_WINDOW"		"12 19")
-//				*eventTag		(0 "DEF_DIR"		"O")
+				*eventTag		(1 "DEF_HIT_LIMB"	"Bip01 PONYTAIL1")
+				*eventTag		(1 "DEF_OPT_FRAME"	"12")
+				*eventTag		(1 "DEF_HIT_END"	"19")
+				*eventTag		(1 "DEF_WINDOW"		"12 19")
+//				*eventTag		(1 "DEF_DIR"		"O")
 				*eventSFX	(2	"SCA_ATTACK"	EMPTY_SLOT	)
 			}
 	// während des Laufens zuschlagen
 			ani			("t_FistAttackMove"			2	""				0.2	0.2	M.	"Sca_AttackMove_M01.asc"	F	1	23)			
 			{
-				*eventTag	(0 "DEF_HIT_LIMB"	"Bip01 PONYTAIL1")
-				*eventTag	(0 "DEF_OPT_FRAME"	"15")
+				*eventTag	(1 "DEF_HIT_LIMB"	"Bip01 PONYTAIL1")
+				*eventTag	(1 "DEF_OPT_FRAME"	"15")
 				*eventSFX	(2	"SCA_ATTACK"	EMPTY_SLOT	)
 			}
 
