@@ -311,8 +311,8 @@ Model ("Snapper")
 			{
 				*eventTag		(1 "DEF_HIT_LIMB"	"BIP01 HEAD")
 				*eventTag		(1 "DEF_OPT_FRAME"	"8")
-				*eventTag		(1 "DEF_HIT_END"	"24")
-				*eventTag		(1 "DEF_WINDOW"		"8 24")
+				*eventTag		(1 "DEF_HIT_END"	"23")
+				*eventTag		(1 "DEF_WINDOW"		"8 23")
 //				*eventTag		(1 "DEF_DIR"		"O")
 				*eventSFX	(1	"SNA_ATTACK"	EMPTY_SLOT	)
 			}

@@ -161,9 +161,9 @@ Model ("HuS")
 			ani			("t_2hAttackR"				1	""				0.0	0.2	M.	"Hum_2hAttackT2_M03.asc"		F	31	60)
 			{
 				*eventTag		(31 "DEF_HIT_LIMB"	"ZS_RIGHTHAND")
-				*eventTag		(31 "DEF_OPT_FRAME"	"35")
-				*eventTag		(31 "DEF_HIT_END"	"59")
-				*eventTag		(31 "DEF_WINDOW"		"34 59")
+				*eventTag		(31 "DEF_OPT_FRAME"	"5")
+				*eventTag		(31 "DEF_HIT_END"	"29")
+				*eventTag		(31 "DEF_WINDOW"		"14 29")
 
 				*eventSFX	(31	"Whoosh"	EMPTY_SLOT	)
 			}

@@ -162,8 +162,8 @@ Model ("Bloodfly")
 			{
 				*eventTag		(1		"DEF_HIT_LIMB"		"BIP01 HOLD STING"			)
 				*eventTag		(1		"DEF_OPT_FRAME"		"12"						)
-				*eventTag		(1		"DEF_HIT_END"		"29"						)
-				*eventTag		(1		"DEF_WINDOW"		"19	29"						)
+				*eventTag		(1		"DEF_HIT_END"		"28"						)
+				*eventTag		(1		"DEF_WINDOW"		"19	28"						)
 //				*eventTag		(1		"DEF_DIR"			"O"							)
 				*eventSFX   	(2     	"BLO_ATTACK"      	EMPTY_SLOT     				)
 			}

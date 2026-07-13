@@ -241,8 +241,8 @@ Model ("Zom")
 			{
 				*eventTag	(1	"DEF_HIT_LIMB"	"BIP01 R HAND")
 				*eventTag	(1	"DEF_OPT_FRAME"	"18")
-				*eventTag	(1	"DEF_HIT_END"	"29")
-				*eventTag	(1	"DEF_WINDOW"	"18	29")
+				*eventTag	(1	"DEF_HIT_END"	"28")
+				*eventTag	(1	"DEF_WINDOW"	"18	28")
 //				*eventTag	(1	"DEF_DIR"		"O")
 				*eventSFX	(10	"ZOM_ATTACK"	EMPTY_SLOT	)
 			}

@@ -327,7 +327,7 @@ Model ("Wolf")
 			ani			("s_FistAttack"				1	"s_FistAttack"	0.1	0.1	M.	"Wol_Attack_Jue00.asc"	F	1	19)
 			{
 				*eventTag	(1	"DEF_OPT_FRAME"		"9")
-				*eventTag	(1	"DEF_HIT_END"		"19")
+				*eventTag	(1	"DEF_HIT_END"		"18")
 				*eventTag	(1	"DEF_WINDOW"		"9	15")
 //				*eventTag	(1	"DEF_DIR"			"U")
 				*eventSFX	(2	"WOL_ATTACK"	EMPTY_SLOT	)

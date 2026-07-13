@@ -212,8 +212,8 @@ Model ("Golem")
 			{
 				*eventTag	(1		"DEF_HIT_LIMB"	"BIP01 R HAND"		)
 				*eventTag	(1 		"DEF_OPT_FRAME"	"27"				)
-				*eventTag	(1 		"DEF_HIT_END"	"49"				)
-				*eventTag	(1		"DEF_WINDOW"	"27 49"				)
+				*eventTag	(1 		"DEF_HIT_END"	"48"				)
+				*eventTag	(1		"DEF_WINDOW"	"27 48"				)
 //				*eventTag	(1		"DEF_DIR"		"O"					)
 				*eventSFX	(1		"GOL_ATTACK"	EMPTY_SLOT			)
 			}

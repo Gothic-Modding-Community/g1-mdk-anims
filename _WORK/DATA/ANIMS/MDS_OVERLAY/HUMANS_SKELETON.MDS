@@ -63,7 +63,7 @@ Model ("HuS")
 			{
 				*eventTag		(1 "DEF_HIT_LIMB"	"ZS_RIGHTHAND")
 				*eventTag		(1 "DEF_OPT_FRAME"	"5")
-				*eventTag		(1 "DEF_HIT_END"	"37")
+				*eventTag		(1 "DEF_HIT_END"	"19")
 				*eventTag		(1 "DEF_WINDOW"		"18 19")
 				*eventSFX		(5	"WHOOSH"	EMPTY_SLOT	)
 				*eventSFX		(18	"BACK"	EMPTY_SLOT	)

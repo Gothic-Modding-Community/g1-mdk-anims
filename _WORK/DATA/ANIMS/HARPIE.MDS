@@ -195,8 +195,8 @@ Model ("Harpie")
 			{
 				*eventTag	(4	"DEF_HIT_LIMB"	"BIP01 R HAND")
 				*eventTag	(4	"DEF_OPT_FRAME"	"20")
-				*eventTag	(4	"DEF_HIT_END"	"25")
-				*eventTag	(4	"DEF_WINDOW"	"16	25")
+				*eventTag	(4	"DEF_HIT_END"	"24")
+				*eventTag	(4	"DEF_WINDOW"	"16	24")
 //				*eventTag	(4	"DEF_DIR"		"O")
 				*eventSFX	(5	"HAR_ATTACK"	EMPTY_SLOT	)
 				

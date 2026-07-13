@@ -332,7 +332,7 @@ Model ("Lurker")
 			}
 			ani			("t_FistAtWater"		1	""					0.1 0.2 M.	"Lur_SwimAt_M01.asc"		F	40	55)
 			{
-				*eventTag	(40	"DEF_OPT_FRAME"		"17")
+				*eventTag	(40	"DEF_OPT_FRAME"		"15")
 				*eventTag	(40	"DEF_HIT_LIMB"		"BIP01 L PONYTAIL1")
 			}
 
