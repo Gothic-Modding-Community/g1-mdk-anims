@@ -1,6 +1,6 @@
-# _WORK Directory
+# Gothic 1 Animations
 
-This directory contains the working data for Gothic 1 animation extraction and organization.
+This directory contains decompiled animation data for Gothic 1.
 
 ## Directory Structure
 
