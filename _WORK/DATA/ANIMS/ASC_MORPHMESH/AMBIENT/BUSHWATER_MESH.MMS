@@ -1,5 +1,5 @@
 morphMesh ("BUSHWATER_MESH")
 {
 	morphRef ("BUSHWATER_MESH.ASC")
-	morphAni ("S_WINDY" 1 1 -1 -1 L "BUSHWATER_MORPH.ASC" 0 6 SPD:10)
+	morphAni ("S_WINDY" 1 1 -1 1 L "BUSHWATER_MORPH.ASC" 0 6 SPD:10)
 }
